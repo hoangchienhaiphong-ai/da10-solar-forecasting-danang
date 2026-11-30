@@ -1,0 +1,695 @@
+{
+  "summary": {
+    "docx_analyzed": "D:\\Thi Kết Thúc Học Phần Môn Nghiên Cứu Khoa Học Trong Tự Nhiên\\DA10_3120225083_NguyenHuuLoc_v2_base.docx",
+    "total_body_paragraphs": 32,
+    "high_priority_count": 21,
+    "medium_priority_count": 8,
+    "low_priority_count": 3,
+    "avg_sentence_words": 71.0,
+    "avg_burstiness_cv": 0.22
+  },
+  "paragraphs": [
+    {
+      "para_index": 69,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 288,
+      "n_sentences": 4,
+      "mean_sent_words": 70.5,
+      "max_sent_words": 93,
+      "burstiness_cv": 0.27,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (93 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (288 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "1.1. Lý do chọn đề tài và bối cảnh nghiên cứu: Việc gia tăng tỷ trọng nguồn điện mặt trời tại khu vực duyên hải miền Trung Việt Nam đặt ra nhu cầu dự báo bức xạ mặt trời toàn phần mặt đất (GHI) trước một ngày phục vụ lập...",
+      "full_text": "1.1. Lý do chọn đề tài và bối cảnh nghiên cứu: Việc gia tăng tỷ trọng nguồn điện mặt trời tại khu vực duyên hải miền Trung Việt Nam đặt ra nhu cầu dự báo bức xạ mặt trời toàn phần mặt đất (GHI) trước một ngày phục vụ lập lịch vận hành (Bui et al., 2022; Nguyen et al., 2025). Thành phố Đà Nẵng (khoảng 16°B) có nền bức xạ cao từ tháng 1 đến tháng 8 nhưng chịu tác động mạnh của nhiễu động mây đối lưu và gió mùa Đông Bắc tương tác với địa hình Bạch Mã – Hải Vân trong các tháng 9–12, khiến bài toán dự báo ở chân trời một ngày (τ = t + 1) trở thành phép thử thực tế giữa Vật lý khí quyển và Khoa học máy tính (Yang et al., 2018; Voyant et al., 2017). Tuy vậy, không ít mô hình học máy đã công bố gặp khó khăn khi tái lập do ba nguyên nhân: (i) rò rỉ dữ liệu thời gian khi đưa biến bức xạ trời quang hoặc khí tượng của chính ngày mục tiêu t + 1 vào tập đặc trưng (Riyanto et al., 2026); (ii) thiếu so sánh với các mô hình chuẩn ngành như quán tính thông minh (Smart Persistence) và trung bình khí hậu (Climatology) (Yang et al., 2020); và (iii) chỉ báo cáo dự báo điểm mà bỏ qua khoảng bất định. Từ thực tế đó, đề tài thiết kế một thí nghiệm đối chứng có kiểm soát để đánh giá hai họ mô hình cây quyết định có giải thích trên chuỗi dữ liệu NASA POWER giai đoạn 2015–2025 tại ô lưới bao thành phố Đà Nẵng."
+    },
+    {
+      "para_index": 70,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 166,
+      "n_sentences": 3,
+      "mean_sent_words": 55.3,
+      "max_sent_words": 85,
+      "burstiness_cv": 0.39,
+      "cliches": [],
+      "code_tokens": [
+        "PreRegistration_DA10"
+      ],
+      "risk_points": 2,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Câu rất dài (85 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)"
+      ],
+      "preview": "1.2. Câu hỏi nghiên cứu và hệ giả thuyết: Nghiên cứu tập trung trả lời ba câu hỏi gắn với bốn giả thuyết đã đăng ký trước tại tệp prereg/PreRegistration_DA10.md (commit bc6d524 trước khi mở tập kiểm tra 2024–2025): (RQ1)...",
+      "full_text": "1.2. Câu hỏi nghiên cứu và hệ giả thuyết: Nghiên cứu tập trung trả lời ba câu hỏi gắn với bốn giả thuyết đã đăng ký trước tại tệp prereg/PreRegistration_DA10.md (commit bc6d524 trước khi mở tập kiểm tra 2024–2025): (RQ1) Khi kiểm soát ranh giới thời gian ở τ = t + 1, Random Forest và XGBoost có đạt kỹ năng dự báo dương so với Smart Persistence và giảm sai số vượt ngưỡng thực tiễn so với hồi quy điều chuẩn Ridge hay không? (RQ2) Đóng góp biên TreeSHAP của các đặc trưng có ổn định qua 5 hạt giống ngẫu nhiên, giữa hai họ mô hình cây và phù hợp với cơ chế truyền xạ khí quyển không? (RQ3) Độ phủ của khoảng dự báo Split Conformal 90% và sai số dự báo thay đổi ra sao giữa mùa khô, mùa mưa bão, nhóm 5% ngày mưa mây cực đoan và khi chuyển giao không huấn luyện lại sang ô lưới thành phố Huế?"
+    },
+    {
+      "para_index": 71,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 75,
+      "n_sentences": 1,
+      "mean_sent_words": 75.0,
+      "max_sent_words": 75,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (75 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "• Giả thuyết H1a (So với chuẩn ngành): Dự báo trung bình tổ hợp 5 hạt giống của XGBoost đạt chỉ số kỹ năng dự báo dương so với Smart Persistence trên tập kiểm tra độc lập 2024–2025, với mức giảm sai số bình phương có ý n...",
+      "full_text": "• Giả thuyết H1a (So với chuẩn ngành): Dự báo trung bình tổ hợp 5 hạt giống của XGBoost đạt chỉ số kỹ năng dự báo dương so với Smart Persistence trên tập kiểm tra độc lập 2024–2025, với mức giảm sai số bình phương có ý nghĩa thống kê theo kiểm định Diebold–Mariano hiệu chỉnh HAC và mẫu hữu hạn HLN (mức ý nghĩa α = 0,05, có hiệu chỉnh đa so sánh Holm)."
+    },
+    {
+      "para_index": 72,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 80,
+      "n_sentences": 1,
+      "mean_sent_words": 78.0,
+      "max_sent_words": 78,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (78 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "• Giả thuyết H1b (Phi tuyến đối chứng tuyến tính): XGBoost giảm ít nhất X = 5,0% sai số RMSE so với hồi quy điều chuẩn bậc hai Ridge kèm ý nghĩa thống kê (α = 0,05, hiệu chỉnh Holm); ngưỡng bảo thủ 5,0% được chọn trước t...",
+      "full_text": "• Giả thuyết H1b (Phi tuyến đối chứng tuyến tính): XGBoost giảm ít nhất X = 5,0% sai số RMSE so với hồi quy điều chuẩn bậc hai Ridge kèm ý nghĩa thống kê (α = 0,05, hiệu chỉnh Holm); ngưỡng bảo thủ 5,0% được chọn trước thực nghiệm từ khoảng cải thiện phổ biến 2%–25% của mô hình phi tuyến khi không dùng dự báo mây số trị ngày kế tiếp (Voyant et al., 2017; Yang et al., 2020)."
+    },
+    {
+      "para_index": 73,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 61,
+      "n_sentences": 1,
+      "mean_sent_words": 61.0,
+      "max_sent_words": 61,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (61 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "• Giả thuyết H2a (Tính nhất quán vật lý của SHAP): Trên tập kiểm tra, giá trị đóng góp biên TreeSHAP có tương quan hạng Spearman âm với độ che phủ mây và độ ẩm tương đối ngày t, đồng thời tương quan hạng dương với bức xạ...",
+      "full_text": "• Giả thuyết H2a (Tính nhất quán vật lý của SHAP): Trên tập kiểm tra, giá trị đóng góp biên TreeSHAP có tương quan hạng Spearman âm với độ che phủ mây và độ ẩm tương đối ngày t, đồng thời tương quan hạng dương với bức xạ đỉnh khí quyển ngày t + 1 và biên độ nhiệt ngày t."
+    },
+    {
+      "para_index": 74,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 57,
+      "n_sentences": 1,
+      "mean_sent_words": 57.0,
+      "max_sent_words": 57,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (57 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "• Giả thuyết H2b (Bất định theo mùa gió mùa): Sai số chuẩn hóa nRMSE của mô hình trong mùa mưa bão Đà Nẵng (tháng 9–12) cao hơn mùa khô (tháng 1–8), thể hiện qua khoảng tin cậy 95% Moving Block Bootstrap (1.000 mẫu lặp) ...",
+      "full_text": "• Giả thuyết H2b (Bất định theo mùa gió mùa): Sai số chuẩn hóa nRMSE của mô hình trong mùa mưa bão Đà Nẵng (tháng 9–12) cao hơn mùa khô (tháng 1–8), thể hiện qua khoảng tin cậy 95% Moving Block Bootstrap (1.000 mẫu lặp) của hiệu số ΔnRMSE nằm hoàn toàn phía trên giá trị 0."
+    },
+    {
+      "para_index": 75,
+      "section": "PHẦN 1. MỞ ĐẦU",
+      "n_words": 155,
+      "n_sentences": 2,
+      "mean_sent_words": 77.5,
+      "max_sent_words": 81,
+      "burstiness_cv": 0.05,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 2,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Câu rất dài (81 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)"
+      ],
+      "preview": "1.3. Mục tiêu, đối tượng – phạm vi và loại hình nghiên cứu: Đối tượng nghiên cứu là chuỗi bức xạ mặt trời toàn phần ngày (đơn vị kWh/m²/ngày) cùng 10 biến bức xạ – khí tượng đi kèm tại ô lưới NASA POWER bao thành phố Đà ...",
+      "full_text": "1.3. Mục tiêu, đối tượng – phạm vi và loại hình nghiên cứu: Đối tượng nghiên cứu là chuỗi bức xạ mặt trời toàn phần ngày (đơn vị kWh/m²/ngày) cùng 10 biến bức xạ – khí tượng đi kèm tại ô lưới NASA POWER bao thành phố Đà Nẵng (tâm 16,0544°B; 108,2022°Đ; giai đoạn 2015–2025 gồm 4.018 ngày) và mở rộng đánh giá chuyển giao không gian tại ô lưới thành phố Huế (16,4637°B; 107,5909°Đ; giai đoạn 2024–2025 gồm 731 ngày). Bài làm thuộc loại hình nghiên cứu ứng dụng thông qua thực nghiệm tính toán có đối chứng, vận dụng bốn chức năng của nghiên cứu khoa học tự nhiên: mô tả chế độ khí hậu bức xạ 11 năm, dự báo định lượng kèm khoảng bất định (trọng tâm), giải thích hành vi mô hình qua giá trị Shapley và gợi mở ứng dụng cho bài toán năng lượng tái tạo địa phương."
+    },
+    {
+      "para_index": 78,
+      "section": "2.1. Cơ sở vật lý truyền xạ khí quyển và chế độ bức xạ mặt trời miền Trung",
+      "n_words": 136,
+      "n_sentences": 2,
+      "mean_sent_words": 67.0,
+      "max_sent_words": 93,
+      "burstiness_cv": 0.39,
+      "cliches": [],
+      "code_tokens": [
+        "K_t"
+      ],
+      "risk_points": 2,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Câu rất dài (93 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)"
+      ],
+      "preview": "Bức xạ mặt trời toàn phần tới mặt phẳng ngang tại mặt đất trong ngày chịu sự chi phối của hai thành phần: bức xạ đỉnh khí quyển là đại lượng hình học thiên văn xác định theo vĩ độ địa lý và ngày thứ tự trong năm (Sayago ...",
+      "full_text": "Bức xạ mặt trời toàn phần tới mặt phẳng ngang tại mặt đất trong ngày chịu sự chi phối của hai thành phần: bức xạ đỉnh khí quyển là đại lượng hình học thiên văn xác định theo vĩ độ địa lý và ngày thứ tự trong năm (Sayago et al., 2019), còn hệ số truyền qua khí quyển biến động phi tuyến theo tán xạ Rayleigh, hấp thụ của cột hơi nước – sol khí và đặc biệt là phản xạ cũng như độ dày quang học của trường mây (Rutan et al., 2015). Tỷ số giữa bức xạ mặt đất và bức xạ đỉnh khí quyển xác định chỉ số quang đãng K_t, cho phép tách phần biến động ngẫu nhiên do thời tiết khỏi chu kỳ mùa thiên văn (Marquez & Coimbra, 2012)."
+    },
+    {
+      "para_index": 80,
+      "section": "2.2. Tổng quan phản biện các hướng nghiên cứu và chuẩn thẩm định dữ liệu",
+      "n_words": 108,
+      "n_sentences": 2,
+      "mean_sent_words": 54.0,
+      "max_sent_words": 79,
+      "burstiness_cv": 0.46,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 2,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Câu rất dài (79 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)"
+      ],
+      "preview": "Quá trình tra cứu và sàng lọc tài liệu được thực hiện qua giao diện truy vấn học thuật CrossRef API và OpenAlex API (kết hợp đối chiếu trang xuất bản gốc của tạp chí) tính đến ngày 30/11/2026 với các cụm từ khóa: (\"solar...",
+      "full_text": "Quá trình tra cứu và sàng lọc tài liệu được thực hiện qua giao diện truy vấn học thuật CrossRef API và OpenAlex API (kết hợp đối chiếu trang xuất bản gốc của tạp chí) tính đến ngày 30/11/2026 với các cụm từ khóa: (\"solar irradiance\" OR \"daily solar radiation\" OR \"NASA POWER\" OR \"CERES SYN1deg\") kết hợp (\"forecasting\" OR \"validation\" OR \"skill score\" OR \"Random Forest\" OR \"XGBoost\" OR \"SHAP\" OR \"conformal prediction\" OR \"Vietnam\" OR \"Southeast Asia\"). Kết quả tuyển chọn gồm 20 bài báo bình duyệt có DOI hợp lệ và 3 tài liệu chuẩn dữ liệu quốc tế, chia thành hai nhóm vấn đề:"
+    },
+    {
+      "para_index": 81,
+      "section": "2.2. Tổng quan phản biện các hướng nghiên cứu và chuẩn thẩm định dữ liệu",
+      "n_words": 324,
+      "n_sentences": 3,
+      "mean_sent_words": 106.3,
+      "max_sent_words": 152,
+      "burstiness_cv": 0.3,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (152 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (324 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "(1) Độ không đảm bảo đo của dữ liệu bức xạ vệ tinh và tái phân tích: Theo tài liệu phương pháp của NASA POWER (NASA LaRC, 2025a, 2025b), các biến bức xạ và độ phủ mây lấy từ sản phẩm vệ tinh CERES SYN1deg lưới 1° × 1°, t...",
+      "full_text": "(1) Độ không đảm bảo đo của dữ liệu bức xạ vệ tinh và tái phân tích: Theo tài liệu phương pháp của NASA POWER (NASA LaRC, 2025a, 2025b), các biến bức xạ và độ phủ mây lấy từ sản phẩm vệ tinh CERES SYN1deg lưới 1° × 1°, trong khi các biến nhiệt – ẩm – áp – gió – mưa lấy từ hệ thống tái phân tích đồng hóa GMAO MERRA-2 lưới 0,5° × 0,625° (Gelaro et al., 2017). Khi đối chiếu với 85 trạm quan trắc bề mặt toàn cầu (gồm 37 trạm chuẩn mặt đất thuộc mạng lưới BSRN — WCRP BSRN, 2025 — và 48 phao đại dương), Rutan et al. (2015) ghi nhận bức xạ sóng ngắn mặt đất của CERES SYN1deg có độ lệch trung bình tháng +3,0 W/m² (độ lệch chuẩn tương đối tháng bằng 5,7%, tương ứng 11,6 W/m²) và độ lệch chuẩn sai số ở quy mô ngày bằng 31,0 W/m² (tương đương 15,3% hay xấp xỉ 0,74 kWh/m²/ngày). Các công trình thẩm định trực tiếp dữ liệu ngày NASA POWER cũng chỉ ra mức độ phụ thuộc vào chế độ mây: Sayago et al. (2019) thu được R² từ 0,85 đến 0,96 tại 31 trạm ở Tây Ban Nha với RMSE = 1,78 MJ/m²/ngày (khoảng 0,49 kWh/m²/ngày) trong điều kiện trời quang; Rodrigues & Braga (2021) ghi nhận R² > 0,82 và sai số chuẩn hóa NRMSE dao động 8%–20% trước hiệu chỉnh (giảm còn 11,2% sau hiệu chỉnh độ lệch vùng) tại miền Nam Bồ Đào Nha; ở đới nhiệt đới Tây Phi, Quansah et al. (2022) báo cáo RMSE từ 0,13 đến 0,46 kWh/m²/ngày (riêng đới ven biển trung bình 0,30 kWh/m²/ngày, MBE +0,13 kWh/m²/ngày); còn tại các trạm nhiệt đới ẩm Trung Java (Indonesia), Riyanto et al. (2026) ghi nhận dữ liệu gốc NASA POWER có RMSE = 3,398 MJ/m²/ngày (xấp xỉ 0,944 kWh/m²/ngày) trước khi hiệu chỉnh độ lệch."
+    },
+    {
+      "para_index": 82,
+      "section": "2.2. Tổng quan phản biện các hướng nghiên cứu và chuẩn thẩm định dữ liệu",
+      "n_words": 263,
+      "n_sentences": 3,
+      "mean_sent_words": 84.3,
+      "max_sent_words": 88,
+      "burstiness_cv": 0.05,
+      "cliches": [
+        "tuyệt đối"
+      ],
+      "code_tokens": [],
+      "risk_points": 6,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (88 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Nhịp câu đều (0.05 < 0,22 — văn AI thường đều nhịp, nên xen câu ngắn 12–18 từ)",
+        "Cụm từ khuôn mẫu (1): tuyệt đối",
+        "Đoạn khá dài (263 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "(2) Chuẩn đánh giá mô hình học máy, giải thích SHAP và định lượng bất định: Marquez & Coimbra (2012) và Yang et al. (2018) xây dựng thước đo kỹ năng dự báo chuẩn hóa theo độ biến động bức xạ, và Yang et al. (2020) khuyến...",
+      "full_text": "(2) Chuẩn đánh giá mô hình học máy, giải thích SHAP và định lượng bất định: Marquez & Coimbra (2012) và Yang et al. (2018) xây dựng thước đo kỹ năng dự báo chuẩn hóa theo độ biến động bức xạ, và Yang et al. (2020) khuyến nghị tránh dùng chỉ số phần trăm sai số tuyệt đối trung bình (MAPE) do mẫu số tiến gần 0 vào ngày mưa mù, thay bằng chỉ số kỹ năng dự báo (Forecast Skill Score) tham chiếu với Climatology và Smart Persistence. Về thuật toán trên dữ liệu khí tượng dạng bảng, Random Forest (Breiman, 2001) và XGBoost (Chen & Guestrin, 2016) thường đạt độ chính xác cạnh tranh (Voyant et al., 2017), cho phép tính giá trị đóng góp biên chính xác trong thời gian đa thức bằng TreeSHAP (Lundberg et al., 2020), kiểm định sai khác chuỗi thời gian bằng Diebold & Mariano (1995) kèm hiệu chỉnh mẫu hữu hạn Harvey et al. (1997), và lập khoảng dự báo không giả định phân phối bằng Split Conformal Prediction (Lei et al., 2018). Tại khu vực Đông Nam Á và Việt Nam, các nghiên cứu của Safari et al. (2026), Bui et al. (2022), Nguyen & Phan (2025) và Nguyen et al. (2025) cho thấy tiềm năng của các mô hình cây và học sâu, nhưng đồng thời Riyanto et al. (2026) cảnh báo rằng việc đưa biến đo đồng thời vào đầu vào sẽ tạo ra độ khớp giả tạo do khôi phục công thức thực nghiệm thay vì năng lực dự báo thực."
+    },
+    {
+      "para_index": 84,
+      "section": "2.3. Xác lập khoảng trống tri thức có giới hạn phạm vi",
+      "n_words": 159,
+      "n_sentences": 1,
+      "mean_sent_words": 159.0,
+      "max_sent_words": 159,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (159 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "Trong phạm vi các công bố truy vấn được trên CrossRef và OpenAlex tính đến tháng 11/2026 với tổ hợp từ khóa nêu tại Mục 2.2, các nghiên cứu dự báo bức xạ mặt trời tại dải ven biển Trung Trung Bộ (Đà Nẵng – Huế) vẫn còn k...",
+      "full_text": "Trong phạm vi các công bố truy vấn được trên CrossRef và OpenAlex tính đến tháng 11/2026 với tổ hợp từ khóa nêu tại Mục 2.2, các nghiên cứu dự báo bức xạ mặt trời tại dải ven biển Trung Trung Bộ (Đà Nẵng – Huế) vẫn còn khoảng trống ở việc kết hợp đồng bộ ba khía cạnh: (i) khóa trước kế hoạch phân tích (pre-registration) đi kèm bộ kiểm thử tự động kiểm tra ranh giới nhân quả ở chân trời t + 1; (ii) đặt mô hình cây phi tuyến đối chứng trực tiếp với cả Smart Persistence và hồi quy tuyến tính có điều chuẩn dưới kiểm định chuỗi thời gian DM-HAC-HLN có hiệu chỉnh đa so sánh Holm; và (iii) đánh giá đồng thời sự suy giảm độ phủ của khoảng dự báo Conformal cùng hiện tượng chia sẻ tín hiệu đa cộng tuyến trong TreeSHAP vào mùa mưa bão gió mùa Đông Bắc."
+    },
+    {
+      "para_index": 87,
+      "section": "3.1. Thu thập dữ liệu theo nguyên tắc FAIR và thống kê mô tả",
+      "n_words": 156,
+      "n_sentences": 3,
+      "mean_sent_words": 52.0,
+      "max_sent_words": 64,
+      "burstiness_cv": 0.17,
+      "cliches": [],
+      "code_tokens": [
+        "Data_Card",
+        "download_nasa_power"
+      ],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (64 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Nhịp câu đều (0.17 < 0,22 — văn AI thường đều nhịp, nên xen câu ngắn 12–18 từ)"
+      ],
+      "preview": "Chuỗi dữ liệu ngày gồm 11 tham số được tải tự động qua kịch bản src/download_nasa_power.py từ cổng NASA POWER Daily API v2.10.5 (tham số community=RE, quy chiếu theo giờ mặt trời địa phương LST, mã giá trị khuyết -999,0;...",
+      "full_text": "Chuỗi dữ liệu ngày gồm 11 tham số được tải tự động qua kịch bản src/download_nasa_power.py từ cổng NASA POWER Daily API v2.10.5 (tham số community=RE, quy chiếu theo giờ mặt trời địa phương LST, mã giá trị khuyết -999,0; NASA LaRC, 2025a, 2025b). Theo bốn nguyên tắc dữ liệu khoa học mở FAIR, tệp JSON nguyên bản chứa khối siêu dữ liệu header (ghi nhận sources=[\"MERRA2\", \"SYN1DEG\", \"POWER\"], tọa độ tâm lưới Đà Nẵng [108,202°Đ; 16,054°B; cao độ lưới 155,61 m] và Huế [107,591°Đ; 16,464°B; cao độ lưới 164,53 m]), bảng CSV chuẩn hóa và tệp mã băm SHA256SUMS.txt được lưu trữ kèm thẻ dữ liệu Data_Card.pdf. Bước kiểm tra chất lượng dữ liệu xác nhận toàn bộ 4.018 ngày tại Đà Nẵng (01/01/2015–31/12/2025) và 731 ngày tại Huế (01/01/2024–31/12/2025) có 0 ngày khuyết và thỏa mãn ràng buộc vật lý (bức xạ mặt đất luôn dương và nhỏ hơn bức xạ đỉnh khí quyển)."
+    },
+    {
+      "para_index": 89,
+      "section": "3.1. Thu thập dữ liệu theo nguyên tắc FAIR và thống kê mô tả",
+      "n_words": 91,
+      "n_sentences": 1,
+      "mean_sent_words": 91.0,
+      "max_sent_words": 91,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (91 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "Số liệu tại Bảng 1 và Hình 1 phản ánh chế độ khí hậu bức xạ đặc trưng của dải ven biển Đà Nẵng: bức xạ mặt đất trung bình đạt 4,84 ± 1,85 kWh/m²/ngày (trung vị 5,26 kWh/m²/ngày, phân phối lệch trái -0,57 do những đợt mây...",
+      "full_text": "Số liệu tại Bảng 1 và Hình 1 phản ánh chế độ khí hậu bức xạ đặc trưng của dải ven biển Đà Nẵng: bức xạ mặt đất trung bình đạt 4,84 ± 1,85 kWh/m²/ngày (trung vị 5,26 kWh/m²/ngày, phân phối lệch trái -0,57 do những đợt mây mưa dày kéo bức xạ xuống mức thấp nhất 0,33 kWh/m²/ngày), độ phủ mây trung bình năm khá cao (73,30 ± 27,12%) và lượng mưa ngày lệch phải mạnh (+7,18; cực đại lên tới 386,08 mm/ngày trong các đợt mưa lớn cuối năm)."
+    },
+    {
+      "para_index": 93,
+      "section": "3.2. Kiến trúc 30 đặc trưng nhân quả thời gian và kiểm thử chống rò rỉ",
+      "n_words": 405,
+      "n_sentences": 4,
+      "mean_sent_words": 101.2,
+      "max_sent_words": 224,
+      "burstiness_cv": 0.73,
+      "cliches": [],
+      "code_tokens": [
+        "K_t",
+        "test_no_leakage"
+      ],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (224 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (405 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Mỗi mẫu học máy được xác định bởi cặp mốc thời gian (ngày đặc trưng t và ngày mục tiêu τ = t + 1) để dự báo bức xạ mặt đất của ngày τ. Tập 30 đặc trưng đầu vào được tổ chức thành 4 cụm vật lý: (1) Cụm hình học thiên văn ...",
+      "full_text": "Mỗi mẫu học máy được xác định bởi cặp mốc thời gian (ngày đặc trưng t và ngày mục tiêu τ = t + 1) để dự báo bức xạ mặt đất của ngày τ. Tập 30 đặc trưng đầu vào được tổ chức thành 4 cụm vật lý: (1) Cụm hình học thiên văn tất định tại ngày t + 1 (chỉ gồm 3 biến hoàn toàn biết trước bằng công thức thiên văn không phụ thuộc thời tiết: bức xạ đỉnh khí quyển ngày kế tiếp và cặp điều hòa sin, cos của ngày trong năm); (2) Cụm lịch sử bức xạ tại các ngày ≤ t (12 biến: bức xạ ngày t, các độ trễ 1, 2, 3, 7 ngày, trung bình trượt 3 và 7 ngày, độ lệch chuẩn trượt 7 ngày, chỉ số quang đãng K_t cùng độ trễ 1 ngày và trung bình 3 ngày, tỷ số trời quang ngày t); (3) Cụm động lực mây – ẩm – mưa tại các ngày ≤ t (8 biến: độ phủ mây ngày t, trễ 1 ngày, trung bình 3 ngày, sai phân 1 ngày; độ ẩm tương đối ngày t và sai phân 1 ngày; logarit lượng mưa ngày t và tổng mưa 3 ngày); (4) Cụm nhiệt – áp – gió tại các ngày ≤ t (7 biến: nhiệt độ trung bình, biên độ nhiệt ngày DTR ngày t và trễ 1 ngày, áp suất bề mặt và sai phân 24 giờ, tốc độ gió 10 m và trung bình trượt 3 ngày). Sau khi cắt 7 ngày đầu để khởi tạo biến trễ, tập huấn luyện (Train) gồm 3.279 mẫu có ngày mục tiêu đến hết 31/12/2023 (loại bỏ dòng có ngày đặc trưng 31/12/2023 khỏi Train vì nhãn mục tiêu thuộc ngày 01/01/2024) và tập kiểm tra độc lập (Test) gồm 731 mẫu từ 01/01/2024 đến 31/12/2025. Thay vì dùng kiểm định chéo k-fold xáo trộn ngẫu nhiên vốn làm rò rỉ thông tin thời tiết tương lai về quá khứ trên chuỗi thời gian, nghiên cứu sử dụng biến thể k-fold nhân quả theo trật tự thời gian TimeSeriesSplit (5 lát cắt, khoảng đệm gap = 1 ngày để ngăn nhãn mục tiêu cuối của lát huấn luyện trùng với biến bức xạ ngày t đầu tiên của lát thẩm định); cả 5 bài kiểm thử tự động trong tệp tests/test_no_leakage.py đều vượt qua kiểm tra."
+    },
+    {
+      "para_index": 95,
+      "section": "3.3. Thiết kế đối chứng 6 mô hình, kiểm định thống kê, Conformal và SHAP",
+      "n_words": 249,
+      "n_sentences": 2,
+      "mean_sent_words": 124.5,
+      "max_sent_words": 212,
+      "burstiness_cv": 0.7,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (212 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (249 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Sáu mô hình được đánh giá công bằng trên cùng tập dữ liệu: (B1) Quán tính thô Raw Persistence lấy bức xạ ngày t làm dự báo cho ngày t + 1; (B2) Trung bình khí hậu DOY Climatology tính trung bình trượt tuần hoàn ±7 ngày t...",
+      "full_text": "Sáu mô hình được đánh giá công bằng trên cùng tập dữ liệu: (B1) Quán tính thô Raw Persistence lấy bức xạ ngày t làm dự báo cho ngày t + 1; (B2) Trung bình khí hậu DOY Climatology tính trung bình trượt tuần hoàn ±7 ngày theo ngày-trong-năm chỉ trên phần huấn luyện của từng lát cắt; (B3) Quán tính thông minh Smart Persistence nhân chỉ số quang đãng ngày t với bức xạ đỉnh khí quyển ngày t + 1; (B4) Hồi quy tuyến tính điều chuẩn bậc hai Ridge đặt sau bộ chuẩn hóa StandardScaler nội bộ từng lát cắt (quét 20 mức hệ số điều chuẩn trên thang logarit [10⁻³, 10⁴], cấu hình tối ưu đạt α = 0,8859); (M1) Random Forest Regressor và (M2) XGBoost Regressor cùng được tinh chỉnh ngẫu nhiên với ngân sách đúng 20 cấu hình trên 5 lát cắt TimeSeriesSplit (hạt giống 42; cấu hình chọn cho Random Forest gồm 150 cây, độ sâu tối đa 7, tối thiểu 10 mẫu ở nút lá, tỷ lệ đặc trưng 0,6; cấu hình chọn cho XGBoost gồm 400 cây, độ sâu tối đa 3, tốc độ học 0,03, tỷ lệ lấy mẫu dòng 0,8, tỷ lệ cột 0,6, hệ số điều chuẩn λ = 10,0). Sau bước chọn tham số, các mô hình được huấn luyện lại trên toàn bộ tập Train 2015–2023 với 5 hạt giống cố định [42, 123, 456, 789, 2026] và đánh giá trên tập Test một lần."
+    },
+    {
+      "para_index": 96,
+      "section": "3.3. Thiết kế đối chứng 6 mô hình, kiểm định thống kê, Conformal và SHAP",
+      "n_words": 288,
+      "n_sentences": 4,
+      "mean_sent_words": 71.0,
+      "max_sent_words": 107,
+      "burstiness_cv": 0.38,
+      "cliches": [],
+      "code_tokens": [
+        "k_ACF"
+      ],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (107 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (288 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Chất lượng dự báo được đo bằng chỉ số chính Forecast Skill Score (so với Climatology và Smart Persistence) cùng các chỉ số RMSE, MAE, nRMSE (%), độ lệch trung bình MBE và hệ số xác định R² (Yang et al., 2020). Để xác địn...",
+      "full_text": "Chất lượng dự báo được đo bằng chỉ số chính Forecast Skill Score (so với Climatology và Smart Persistence) cùng các chỉ số RMSE, MAE, nRMSE (%), độ lệch trung bình MBE và hệ số xác định R² (Yang et al., 2020). Để xác định độ dài khối cho khoảng tin cậy 95% Moving Block Bootstrap (1.000 mẫu lặp), hàm tự tương quan phần dư ngoài mẫu trên tập Train (2.730 ngày; Hình C1 tại Phụ lục C) được kiểm tra trước: dù hệ số tự tương quan bậc 1 bằng 0,031 đã nằm trong ngưỡng nhiễu trắng ±0,038 nhờ các biến trễ hấp thụ quán tính ngắn hạn, quy tắc đăng ký trước L = max(7, k_ACF) ấn định khối L = 7 ngày nhằm bảo toàn chu kỳ thời tiết tuần lễ (phù hợp với dao động tự tương quan bậc 7 bằng 0,071 trên tập Test). Sự khác biệt sai số giữa các mô hình được kiểm định bằng phép thử Diebold–Mariano trên hiệu bình phương sai số với ước lượng phương sai bền vững Newey–West HAC (nhân Bartlett, băng thông tự động q = 6 ngày) và hệ số hiệu chỉnh mẫu hữu hạn Harvey–Leybourne–Newbold trên phân phối Student-t (730 bậc tự do), đối chiếu cùng kiểm định phi tham số Wilcoxon signed-rank và áp dụng hiệu chỉnh Holm–Bonferroni cho họ 6 cặp so sánh (Diebold & Mariano, 1995; Harvey et al., 1997). Khoảng dự báo phi tham số 90% được xây dựng bằng Split Conformal Prediction (Lei et al., 2018) dùng trọn năm 2023 (365 ngày) làm tập hiệu chuẩn tách biệt trước tập Test; việc giải thích mô hình thực hiện qua TreeSHAP trên cả 5 hạt giống (Lundberg et al., 2020)."
+    },
+    {
+      "para_index": 105,
+      "section": "4.2. Kiểm định thống kê DM-HAC-HLN và đánh giá giả thuyết H1a, H1b",
+      "n_words": 226,
+      "n_sentences": 5,
+      "mean_sent_words": 45.2,
+      "max_sent_words": 87,
+      "burstiness_cv": 0.55,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (87 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (226 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Đối chiếu Bảng 3 với bản đăng ký trước cho thấy hai kết quả rõ ràng. Thứ nhất, giả thuyết H1a được xác nhận: so với Smart Persistence, tổ hợp XGBoost giảm trung bình bình phương sai số -0,5281 (kWh/m²/ngày)², đạt thống k...",
+      "full_text": "Đối chiếu Bảng 3 với bản đăng ký trước cho thấy hai kết quả rõ ràng. Thứ nhất, giả thuyết H1a được xác nhận: so với Smart Persistence, tổ hợp XGBoost giảm trung bình bình phương sai số -0,5281 (kWh/m²/ngày)², đạt thống kê DM-HLN = -6,404 với giá trị p một phía sau hiệu chỉnh Holm bằng 5,435e-10 và p hai phía bằng 1,087e-09 (kiểm định phụ Wilcoxon cũng cho p = 5,315e-05). Thứ hai, giả thuyết H1b ghi nhận một kết quả âm tính một phần: xét về ý nghĩa thống kê, XGBoost có sai số thấp hơn có ý nghĩa so với hồi quy Ridge sau hiệu chỉnh Holm (DM-HLN = -2,336, p một phía = 0,0197 < 0,05; p hai phía = 0,0395 < 0,05) và thấp hơn Random Forest (DM-HLN = -2,529, p hai phía = 0,0350), còn Random Forest không khác biệt có ý nghĩa so với Ridge (giảm 0,68%, p hai phía = 0,4890). Tuy nhiên, xét về biên độ thực tiễn, mức giảm RMSE của XGBoost trước Ridge chỉ đạt +2,31%, thấp hơn ngưỡng kỳ vọng X = 5,0% đã khóa trước khi chạy tập Test. Giữ đúng cam kết không sửa lùi giả thuyết sau khi biết kết quả, bài làm kết luận H1b đạt ý nghĩa thống kê nhưng không đạt ngưỡng độ lớn hiệu ứng 5,0%."
+    },
+    {
+      "para_index": 108,
+      "section": "4.3. Khoảng dự báo Split Conformal 90% và phân tích mùa mưa bão (H2b)",
+      "n_words": 159,
+      "n_sentences": 4,
+      "mean_sent_words": 39.8,
+      "max_sent_words": 45,
+      "burstiness_cv": 0.15,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 2,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Nhịp câu đều (0.15 < 0,22 — văn AI thường đều nhịp, nên xen câu ngắn 12–18 từ)"
+      ],
+      "preview": "Số liệu Bảng 4 và Hình 3 cho thấy khoảng dự báo Split Conformal 90% đạt độ phủ thực nghiệm 90,42% trên toàn tập kiểm tra 731 ngày (lệch +0,42 điểm phần trăm so với mức danh định 90,0%, độ rộng trung bình 3,629 kWh/m²/ngà...",
+      "full_text": "Số liệu Bảng 4 và Hình 3 cho thấy khoảng dự báo Split Conformal 90% đạt độ phủ thực nghiệm 90,42% trên toàn tập kiểm tra 731 ngày (lệch +0,42 điểm phần trăm so với mức danh định 90,0%, độ rộng trung bình 3,629 kWh/m²/ngày). Tuy nhiên, khi phân tổ theo mùa gió mùa, độ phủ đạt 91,17% trong mùa khô (tháng 1–8, N = 487 ngày) nhưng giảm xuống 88,93% (-1,07 điểm phần trăm dưới mức danh định) trong mùa mưa bão (tháng 9–12, N = 244 ngày). Cùng chiều với mức giảm độ phủ này, sai số chuẩn hóa nRMSE của XGBoost tăng từ 21,72% ở mùa khô (bức xạ trung bình 5,232 kWh/m²/ngày) lên 33,05% ở mùa mưa bão (bức xạ trung bình còn 3,572 kWh/m²/ngày). Hiệu số ΔnRMSE = +11,32 điểm phần trăm có khoảng tin cậy 95% Moving Block Bootstrap là [+6,71%; +18,15%], nằm hoàn toàn trên 0 và ủng hộ giả thuyết H2b."
+    },
+    {
+      "para_index": 113,
+      "section": "4.4. Giải thích mô hình TreeSHAP, tính nhất quán vật lý (H2a) và cụm biến",
+      "n_words": 266,
+      "n_sentences": 4,
+      "mean_sent_words": 66.5,
+      "max_sent_words": 91,
+      "burstiness_cv": 0.28,
+      "cliches": [
+        "tuyệt đối"
+      ],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (91 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cụm từ khuôn mẫu (1): tuyệt đối",
+        "Đoạn khá dài (266 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Kết quả phân tích TreeSHAP trên tập kiểm tra (Bảng 5, Hình 4 và Hình C2–C3 tại Phụ lục C) cho thấy thứ tự quan trọng đặc trưng duy trì ổn định cao giữa 5 hạt giống ngẫu nhiên: tương quan hạng Spearman trung bình từng cặp...",
+      "full_text": "Kết quả phân tích TreeSHAP trên tập kiểm tra (Bảng 5, Hình 4 và Hình C2–C3 tại Phụ lục C) cho thấy thứ tự quan trọng đặc trưng duy trì ổn định cao giữa 5 hạt giống ngẫu nhiên: tương quan hạng Spearman trung bình từng cặp đạt 0,986 ở XGBoost (thấp nhất 0,976) và 0,980 ở Random Forest, đồng thời tương quan hạng giữa hai họ mô hình cây đạt ρ_s = 0,857 (p = 1,47e-09). Năm đặc trưng có đóng góp tuyệt đối trung bình lớn nhất trong XGBoost lần lượt là bức xạ mặt đất ngày t (0,504 kWh/m²/ngày), bức xạ đỉnh khí quyển ngày t + 1 (0,270), logarit lượng mưa ngày t (0,182), thành phần cosin ngày trong năm (0,180) và độ che phủ mây ngày t (0,167). Đối với giả thuyết H2a, ba biến gồm độ phủ mây ngày t (-0,964 ở XGBoost; -0,916 ở Random Forest), bức xạ đỉnh khí quyển ngày t + 1 (+0,953; +0,867) và biên độ nhiệt ngày t (+0,486; +0,635) đều mang dấu phù hợp với lý thuyết truyền xạ trên cả hai mô hình; riêng độ ẩm tương đối ngày t mang dấu âm như kỳ vọng trên Random Forest (-0,655) nhưng mang tương quan dương nhỏ trên XGBoost (+0,357, xếp hạng 23/30 với biên độ trung bình chỉ 0,014 kWh/m²/ngày). Khi cộng gộp giá trị tuyệt đối SHAP theo 4 cụm vật lý (Hình C3b), Cụm lịch sử bức xạ đóng góp 40,7%, Cụm thiên văn 26,9%, Cụm mây – ẩm – mưa 22,4% và Cụm nhiệt – áp – gió 10,0%."
+    },
+    {
+      "para_index": 122,
+      "section": "5.1. Ý nghĩa vật lý của khoảng cách hiệu năng và kết quả âm tính một phần ở H1b",
+      "n_words": 315,
+      "n_sentences": 3,
+      "mean_sent_words": 104.3,
+      "max_sent_words": 118,
+      "burstiness_cv": 0.17,
+      "cliches": [],
+      "code_tokens": [
+        "K_t"
+      ],
+      "risk_points": 5,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (118 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Nhịp câu đều (0.17 < 0,22 — văn AI thường đều nhịp, nên xen câu ngắn 12–18 từ)",
+        "Đoạn khá dài (315 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Mức cải thiện kỹ năng +14,03% đến +15,43% của Random Forest và XGBoost so với Smart Persistence cho thấy giả định giữ nguyên chỉ số quang đãng K_t giữa hai ngày liên tiếp không phản ánh đủ động lực thời tiết ven biển miề...",
+      "full_text": "Mức cải thiện kỹ năng +14,03% đến +15,43% của Random Forest và XGBoost so với Smart Persistence cho thấy giả định giữ nguyên chỉ số quang đãng K_t giữa hai ngày liên tiếp không phản ánh đủ động lực thời tiết ven biển miền Trung: sau một ngày mưa mù hoặc nắng gắt, nhiễu động nhiệt đới và gió mùa thường kéo trạng thái bầu trời dịch chuyển về phía trung bình theo mùa trong vòng 24–48 giờ, và các đặc trưng biên độ nhiệt ngày DTR, tổng mưa 3 ngày cùng biến thiên độ phủ mây giúp mô hình nắm bắt xu thế hồi quy về trung bình có điều kiện (Yang et al., 2020; Safari et al., 2026). Bên cạnh đó, kết quả âm tính một phần ở giả thuyết H1b — XGBoost vượt Ridge có ý nghĩa thống kê (p một phía sau hiệu chỉnh Holm bằng 0,0197) nhưng mức giảm RMSE chỉ đạt 2,31% thay vì ngưỡng 5,0% — gợi ra một nhận xét thực chất về thiết kế đặc trưng: khi các biến đầu vào đã được biến đổi dựa trên tri thức vật lý (như tỷ số quang đãng K_t, tỷ số trời quang, logarit lượng mưa và hàm điều hòa chu kỳ năm), phép chiếu tuyến tính có điều chuẩn Ridge đã thu nhận được khoảng 87% mức cải thiện kỹ năng so với XGBoost (+13,43% trên +15,43%). Phần cải thiện tăng thêm 2,31% của XGBoost chủ yếu đến từ việc mô tả bước gãy phi tuyến khi độ che phủ mây vượt ngưỡng 85% (Hình C2b tại Phụ lục C), trong khi ngưỡng sàn sai số quanh 1,15 kWh/m²/ngày phản ánh phần biến thiên ngẫu nhiên của mây ngày t + 1 không thể đoán trước chỉ từ chuỗi quan trắc quá khứ tại một điểm lưới nếu thiếu trường dự báo thời tiết số trị (NWP)."
+    },
+    {
+      "para_index": 124,
+      "section": "5.2. Đa cộng tuyến khí quyển trong TreeSHAP và ranh giới giữa giải thích với nhân quả",
+      "n_words": 275,
+      "n_sentences": 5,
+      "mean_sent_words": 54.8,
+      "max_sent_words": 85,
+      "burstiness_cv": 0.39,
+      "cliches": [
+        "tuyệt đối"
+      ],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (85 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cụm từ khuôn mẫu (1): tuyệt đối",
+        "Đoạn khá dài (275 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Sự trái dấu tương quan SHAP của biến độ ẩm tương đối ngày t giữa Random Forest (-0,655) và XGBoost (+0,357 với biên độ trung bình rất nhỏ 0,014 kWh/m²/ngày) là ví dụ cụ thể về hiện tượng phân chia tín hiệu khi các biến đ...",
+      "full_text": "Sự trái dấu tương quan SHAP của biến độ ẩm tương đối ngày t giữa Random Forest (-0,655) và XGBoost (+0,357 với biên độ trung bình rất nhỏ 0,014 kWh/m²/ngày) là ví dụ cụ thể về hiện tượng phân chia tín hiệu khi các biến đầu vào tương quan mạnh (Lundberg et al., 2020). Trong khí quyển nhiệt đới ẩm ven biển, độ ẩm tương đối, độ phủ mây và lượng mưa biến thiên đồng thời. Ở Random Forest, mỗi cây quyết định lấy mẫu ngẫu nhiên một tập con đặc trưng (tỷ lệ 0,6) và học độc lập, nên biến độ ẩm thường xuyên đứng ra đại diện cho trạng thái mây ẩm và nhận đóng góp âm trực tiếp. Ngược lại, ở XGBoost học tuần tự trên phần dư với cây nông (độ sâu bằng 3), các nhánh tách đầu tiên ưu tiên sử dụng hai biến có tương quan mạnh hơn với bức xạ là logarit lượng mưa (hạng 3) và độ che phủ mây (hạng 5) để trừ đi phần suy giảm bức xạ; ở những vòng lặp sau, độ ẩm chỉ còn đóng vai trò hiệu chỉnh phần dư nhỏ giữa ngày ẩm mù không mưa và ngày mưa rào lớn. Hiện tượng này nhắc nhở rằng giá trị SHAP phản ánh cách hàm toán học của mô hình phân bổ dự báo trên phân phối dữ liệu đã học chứ không chứng minh tác động nhân quả vật lý tách biệt của từng biến đơn lẻ, do đó việc diễn giải gộp theo Cụm mây – ẩm – mưa (chiếm 22,4% tổng đóng góp tuyệt đối) là cần thiết."
+    },
+    {
+      "para_index": 126,
+      "section": "5.3. Hạn chế không gian, giả định vận hành Hindcast và khía cạnh đạo đức dữ liệu",
+      "n_words": 396,
+      "n_sentences": 6,
+      "mean_sent_words": 65.5,
+      "max_sent_words": 96,
+      "burstiness_cv": 0.44,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (96 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (396 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Khi xem xét khả năng ứng dụng, nghiên cứu ghi nhận ba giới hạn chính. Thứ nhất là sai số đại diện không gian và sự lệch độ phân giải gốc: bức xạ CERES SYN1deg biểu diễn giá trị trung bình của cả ô lưới 1° × 1° (khoảng 11...",
+      "full_text": "Khi xem xét khả năng ứng dụng, nghiên cứu ghi nhận ba giới hạn chính. Thứ nhất là sai số đại diện không gian và sự lệch độ phân giải gốc: bức xạ CERES SYN1deg biểu diễn giá trị trung bình của cả ô lưới 1° × 1° (khoảng 110 km × 110 km, mang độ lệch chuẩn sai số ngày nội tại khoảng 0,74 kWh/m²/ngày theo Rutan et al. (2015)) bao phủ cả mặt nước Vịnh Đà Nẵng lẫn sườn Đông dãy Trường Sơn – Hải Vân, trong khi nhóm biến khí tượng MERRA-2 có lưới 0,5° × 0,625° (Gelaro et al., 2017). Thử nghiệm chuyển giao sang ô lưới thành phố Huế minh họa rõ hiệu ứng địa hình này: đèo Hải Vân chắn gió mùa Đông Bắc làm mây tầng thấp tích tụ dày hơn ở phía Huế (bức xạ trung bình 2024–2025 tại Huế là 4,11 kWh/m²/ngày so với 4,68 kWh/m²/ngày tại Đà Nẵng), dẫn đến độ lệch dự báo thừa khoảng +0,39 đến +0,47 kWh/m²/ngày và giải thích vì sao mô hình lấy mẫu túi Random Forest (+7,25%) ít nhạy với dịch chuyển phân phối địa phương hơn mô hình tăng cường gradient XGBoost (+4,50%). Thứ hai là giả định vận hành hồi cố (hindcast): thí nghiệm giả sử giá trị trung bình ngày t có sẵn ngay cuối ngày t, trong khi dữ liệu vệ tinh CERES/MERRA-2 thực tế có độ trễ xử lý vài ngày, đồng thời vào nhóm 5% ngày mưa bão cực đoan mô hình vẫn dự báo thừa đáng kể (MBE = +1,205 kWh/m²/ngày) vì thiếu dự báo bão số trị ngày t + 1. Thứ ba, về đạo đức và pháp lý dữ liệu, bộ dữ liệu khí quyển lưới vĩ mô thuộc phạm vi công cộng và không chứa thông tin định danh cá nhân nên không phát sinh rủi ro xâm phạm quyền riêng tư, song người sử dụng cần cảnh giác với thiên lệch ước lượng vệ tinh ở vùng ven biển nhiều mây (Quansah et al., 2022) trước khi áp dụng cho các hệ thống điện mặt trời mái nhà quy mô điểm. Nghiên cứu trích dẫn đầy đủ câu ghi công nguồn dữ liệu theo quy định của NASA: \"These data were obtained from the NASA Langley Research Center (LaRC) POWER Project funded through the NASA Earth Science/Applied Science Program.\""
+    },
+    {
+      "para_index": 128,
+      "section": "PHẦN 6. KẾT LUẬN VÀ KIẾN NGHỊ",
+      "n_words": 304,
+      "n_sentences": 4,
+      "mean_sent_words": 76.0,
+      "max_sent_words": 101,
+      "burstiness_cv": 0.31,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (101 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Đoạn khá dài (304 từ — cân nhắc tách thành 2 đoạn)"
+      ],
+      "preview": "Trên cơ sở thực nghiệm đối chứng đã đăng ký trước với chuỗi dữ liệu 11 năm (2015–2025) tại ô lưới NASA POWER bao thành phố Đà Nẵng, bài tiểu luận rút ra bốn kết luận: (1) Quy trình tách tập theo ngày mục tiêu τ = t + 1 k...",
+      "full_text": "Trên cơ sở thực nghiệm đối chứng đã đăng ký trước với chuỗi dữ liệu 11 năm (2015–2025) tại ô lưới NASA POWER bao thành phố Đà Nẵng, bài tiểu luận rút ra bốn kết luận: (1) Quy trình tách tập theo ngày mục tiêu τ = t + 1 kết hợp TimeSeriesSplit (khoảng đệm gap = 1) và 5 bài kiểm thử tự động giúp ngăn ngừa rò rỉ dữ liệu thời gian, đồng thời duy trì độ ổn định cao qua 5 hạt giống ngẫu nhiên (độ lệch chuẩn RMSE giữa các hạt giống của XGBoost bằng 0,0022 kWh/m²/ngày). (2) Tổ hợp 5 hạt giống XGBoost đạt sai số thấp nhất (RMSE = 1,151 kWh/m²/ngày, kỹ năng dự báo +15,43% so với Smart Persistence, p hiệu chỉnh Holm = 5,435e-10), xác nhận giả thuyết H1a; đối với H1b, dù XGBoost giảm sai số có ý nghĩa thống kê trước hồi quy Ridge (p một phía hiệu chỉnh Holm = 0,0197), biên độ giảm RMSE chỉ đạt 2,31% (< ngưỡng 5,0% đã đăng ký), cho thấy việc thiết kế các đặc trưng vật lý phù hợp đóng góp phần lớn hiệu năng dự báo ở quy mô ngày. (3) Khoảng dự báo Split Conformal 90% đạt độ phủ 90,42% trên toàn tập kiểm tra nhưng giảm xuống 88,93% trong mùa mưa bão (tháng 9–12), đi kèm mức tăng sai số chuẩn hóa ΔnRMSE = +11,32 điểm phần trăm (95% CI [+6,71%; +18,15%], ủng hộ giả thuyết H2b). (4) Giá trị TreeSHAP ổn định giữa các hạt giống (ρ_s = 0,986) và phù hợp cơ chế vật lý khi xét theo 4 cụm đặc trưng tương quan, đồng thời các mô hình học máy vẫn giữ kỹ năng dương (+4,50% đến +7,25%) khi dự báo không huấn luyện lại tại ô lưới TP. Huế."
+    },
+    {
+      "para_index": 129,
+      "section": "PHẦN 6. KẾT LUẬN VÀ KIẾN NGHỊ",
+      "n_words": 128,
+      "n_sentences": 1,
+      "mean_sent_words": 128.0,
+      "max_sent_words": 128,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 4,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (128 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cả đoạn chỉ có 1 câu dài duy nhất (nên tách câu)"
+      ],
+      "preview": "Hướng phát triển tiếp theo có thể tổ chức thành một đề cương nghiên cứu liên ngành kết hợp ba mảng: Khí tượng học – Vật lý khí quyển (bổ sung dự báo trường mây và bức xạ từ mô hình số trị ECMWF hoặc GFS ở chân trời 24–48...",
+      "full_text": "Hướng phát triển tiếp theo có thể tổ chức thành một đề cương nghiên cứu liên ngành kết hợp ba mảng: Khí tượng học – Vật lý khí quyển (bổ sung dự báo trường mây và bức xạ từ mô hình số trị ECMWF hoặc GFS ở chân trời 24–48 giờ để giảm sai số trong các đợt mưa lớn cực đoan), Kỹ thuật đo lường – Điện mặt trời (đối chiếu và hiệu chỉnh dữ liệu lưới vệ tinh 110 km với số liệu bức xạ kế pyranometer đo trực tiếp tại mặt đất Đà Nẵng), và Khoa học máy tính (thử nghiệm suy luận Conformal thích nghi theo thời gian thực để duy trì độ phủ 90% ổn định ngay trong mùa gió mùa Đông Bắc)."
+    },
+    {
+      "para_index": 132,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 41,
+      "n_sentences": 1,
+      "mean_sent_words": 41.0,
+      "max_sent_words": 41,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 0,
+      "level": "LOW",
+      "badge": "🟢 NHỊP CÂU TỐT",
+      "bg": "#e8f5e9",
+      "flags": [],
+      "preview": "Nhìn lại toàn bộ quá trình thực hiện Dự án 10, kiến thức của từng chương từ Chương 1 đến Chương 6 trong học phần đã được vận dụng trực tiếp để giải quyết các vướng mắc thực tế như sau:",
+      "full_text": "Nhìn lại toàn bộ quá trình thực hiện Dự án 10, kiến thức của từng chương từ Chương 1 đến Chương 6 trong học phần đã được vận dụng trực tiếp để giải quyết các vướng mắc thực tế như sau:"
+    },
+    {
+      "para_index": 133,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 96,
+      "n_sentences": 2,
+      "mean_sent_words": 48.0,
+      "max_sent_words": 52,
+      "burstiness_cv": 0.08,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 1,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Độ dài câu TB cao (48.0 từ)"
+      ],
+      "preview": "• Chương 1 (Bản chất, chức năng và tính kiểm chứng – lặp lại): Khó khăn ban đầu của sinh viên Tin học là dễ coi học máy như bài toán tối ưu điểm số thuần túy mà xem nhẹ điều kiện tái lập. Vận dụng bốn chức năng của nghiê...",
+      "full_text": "• Chương 1 (Bản chất, chức năng và tính kiểm chứng – lặp lại): Khó khăn ban đầu của sinh viên Tin học là dễ coi học máy như bài toán tối ưu điểm số thuần túy mà xem nhẹ điều kiện tái lập. Vận dụng bốn chức năng của nghiên cứu KHTN, tôi định vị trọng tâm vào dự báo có giải thích gắn với chế độ khí hậu 11 năm, ghim môi trường Python 3.11.9 tương thích Colab và cố định 5 hạt giống để ai chạy lại cũng thu được cùng kết quả."
+    },
+    {
+      "para_index": 134,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 83,
+      "n_sentences": 2,
+      "mean_sent_words": 41.5,
+      "max_sent_words": 45,
+      "burstiness_cv": 0.08,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 0,
+      "level": "LOW",
+      "badge": "🟢 NHỊP CÂU TỐT",
+      "bg": "#e8f5e9",
+      "flags": [],
+      "preview": "• Chương 2 (Vấn đề, câu hỏi – giả thuyết và khoảng trống có giới hạn): Khi sàng lọc 20 bài báo qua CrossRef và OpenAlex, biên cải thiện của mô hình phi tuyến phân tán rộng nên rất dễ viết nhận định chủ quan. Tôi khắc phụ...",
+      "full_text": "• Chương 2 (Vấn đề, câu hỏi – giả thuyết và khoảng trống có giới hạn): Khi sàng lọc 20 bài báo qua CrossRef và OpenAlex, biên cải thiện của mô hình phi tuyến phân tán rộng nên rất dễ viết nhận định chủ quan. Tôi khắc phục bằng cách giới hạn phạm vi tuyên bố khoảng trống theo cơ sở dữ liệu, từ khóa và mốc thời gian, đồng thời khóa ngưỡng bảo thủ X = 5,0% cho H1b trước thực nghiệm."
+    },
+    {
+      "para_index": 135,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 86,
+      "n_sentences": 2,
+      "mean_sent_words": 43.0,
+      "max_sent_words": 51,
+      "burstiness_cv": 0.19,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 1,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Độ dài câu TB cao (43.0 từ)"
+      ],
+      "preview": "• Chương 3 (Thiết kế đối chứng và kiểm soát biến – rò rỉ thời gian): Bẫy dễ mắc nhất nằm ở biên năm 31/12/2023 và điểm nối giữa các lát cắt kiểm định chéo. Áp dụng thiết kế thí nghiệm có đối chứng, tôi định danh mẫu theo...",
+      "full_text": "• Chương 3 (Thiết kế đối chứng và kiểm soát biến – rò rỉ thời gian): Bẫy dễ mắc nhất nằm ở biên năm 31/12/2023 và điểm nối giữa các lát cắt kiểm định chéo. Áp dụng thiết kế thí nghiệm có đối chứng, tôi định danh mẫu theo ngày mục tiêu τ = t + 1, dùng TimeSeriesSplit (gap = 1) thay cho k-fold ngẫu nhiên, đặt mô hình cạnh 4 mốc tham chiếu chuẩn ngành và viết 5 bài kiểm thử pytest tự động."
+    },
+    {
+      "para_index": 136,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 92,
+      "n_sentences": 2,
+      "mean_sent_words": 46.0,
+      "max_sent_words": 65,
+      "burstiness_cv": 0.41,
+      "cliches": [
+        "tuyệt đối"
+      ],
+      "code_tokens": [],
+      "risk_points": 3,
+      "level": "HIGH",
+      "badge": "🔴 ƯU TIÊN VIẾT LẠI CAO",
+      "bg": "#fdecea",
+      "flags": [
+        "Câu rất dài (65 từ > 55 từ — nên tách thành 2–3 câu ngắn dài đan xen)",
+        "Cụm từ khuôn mẫu (1): tuyệt đối"
+      ],
+      "preview": "• Chương 4 (Dữ liệu FAIR, độ không đảm bảo đo và kiểm định thống kê): Thay vì xem số liệu API là giá trị tuyệt đối, tôi lưu nguyên siêu dữ liệu header JSON kèm mã băm SHA256 và đối chiếu bài thẩm định CERES SYN1deg với t...",
+      "full_text": "• Chương 4 (Dữ liệu FAIR, độ không đảm bảo đo và kiểm định thống kê): Thay vì xem số liệu API là giá trị tuyệt đối, tôi lưu nguyên siêu dữ liệu header JSON kèm mã băm SHA256 và đối chiếu bài thẩm định CERES SYN1deg với trạm BSRN để tách rõ độ lệch tháng (+3,0 W/m²) với độ lệch chuẩn ngày (~0,74 kWh/m²/ngày). Tự tương quan phần dư được xử lý bằng Moving Block Bootstrap (L = 7 ngày từ chẩn đoán ACF) và kiểm định DM-HAC-HLN hiệu chỉnh Holm."
+    },
+    {
+      "para_index": 137,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 84,
+      "n_sentences": 2,
+      "mean_sent_words": 42.0,
+      "max_sent_words": 44,
+      "burstiness_cv": 0.05,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 0,
+      "level": "LOW",
+      "badge": "🟢 NHỊP CÂU TỐT",
+      "bg": "#e8f5e9",
+      "flags": [],
+      "preview": "• Chương 5 (Cấu trúc IMRAD, lập luận bằng chứng và chuẩn trình bày): Khi rà soát bản nháp đầu tiên, tôi phát hiện lỗi phông chữ phụ từ theme, lẫn dấu chấm thập phân tiếng Anh và bảng ngắt dòng lẻ qua trang. Tôi đã chuẩn ...",
+      "full_text": "• Chương 5 (Cấu trúc IMRAD, lập luận bằng chứng và chuẩn trình bày): Khi rà soát bản nháp đầu tiên, tôi phát hiện lỗi phông chữ phụ từ theme, lẫn dấu chấm thập phân tiếng Anh và bảng ngắt dòng lẻ qua trang. Tôi đã chuẩn hóa lại style Times New Roman, dùng trường SEQ/TOC tự động cho Danh mục bảng – hình, đồng bộ dấu phẩy thập phân và kiểm tra khớp hai chiều cả 23 tài liệu tham khảo APA 7."
+    },
+    {
+      "para_index": 138,
+      "section": "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN",
+      "n_words": 92,
+      "n_sentences": 2,
+      "mean_sent_words": 46.0,
+      "max_sent_words": 46,
+      "burstiness_cv": 0.0,
+      "cliches": [],
+      "code_tokens": [],
+      "risk_points": 1,
+      "level": "MEDIUM",
+      "badge": "🟠 NÊN CHỈNH NHỊP CÂU",
+      "bg": "#fff8e1",
+      "flags": [
+        "Độ dài câu TB cao (46.0 từ)"
+      ],
+      "preview": "• Chương 6 (Liêm chính khoa học, trách nhiệm với AI và hướng liên ngành): Thử thách lớn nhất là khi tập Test cho thấy XGBoost chỉ giảm 2,31% RMSE trước Ridge (< ngưỡng 5,0% của H1b) và biến độ ẩm mang dấu SHAP dương nhỏ....",
+      "full_text": "• Chương 6 (Liêm chính khoa học, trách nhiệm với AI và hướng liên ngành): Thử thách lớn nhất là khi tập Test cho thấy XGBoost chỉ giảm 2,31% RMSE trước Ridge (< ngưỡng 5,0% của H1b) và biến độ ẩm mang dấu SHAP dương nhỏ. Giữ đúng cam kết đăng ký trước, tôi không sửa lùi giả thuyết mà phân tích rõ vai trò tuyến tính hóa của đặc trưng vật lý và đa cộng tuyến mây – mưa – ẩm, đồng thời khai báo minh bạch từng khâu dùng AI."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿Record_Type,Cite_Key,Identifier,HTTP_Status,First_Author,Year,Is_Retracted,OpenAlex_Citations,Audit_Status,Claim_Verification_Note
+Peer_Reviewed_DOI,yang2020verification,10.1016/j.solener.2020.04.019,200,Yang,2020,False,284.0,VERIFIED_OK,Verified standard paper: Defines deterministic solar forecast Skill Score SS = 1 - RMSE_model/RMSE_ref & cautions against MAPE near zero irradiance.
+Peer_Reviewed_DOI,yang2018history,10.1016/j.solener.2017.11.023,200,Yang,2018,False,646.0,VERIFIED_OK,Comprehensive review of solar irradiance and PV forecasting methods and baselines.
+Peer_Reviewed_DOI,marquez2013proposed,10.1115/1.4007496,200,Marquez,2012,False,183.0,VERIFIED_OK,Foundational formulation of solar forecast skill score relative to persistence/smart persistence.
+Peer_Reviewed_DOI,rutan2015ceres,10.1175/jtech-d-14-00165.1,200,Rutan,2015,False,418.0,VERIFIED_OK,"Verified: Monthly SW bias +3.0 W/m2, monthly rel SD 5.7% (11.6 W/m2), daily SD 31.0 W/m2 (15.3% ~ 0.74 kWh/m2/day) vs 85 sites (37 BSRN/land + 48 buoys)."
+Peer_Reviewed_DOI,gelaro2017merra2,10.1175/jcli-d-16-0758.1,200,Gelaro,2017,False,10177.0,VERIFIED_OK,Canonical paper for NASA GMAO MERRA-2 meteorological reanalysis (0.5 x 0.625 deg).
+Peer_Reviewed_DOI,quansah2022assessment,10.1038/s41598-022-14126-9,200,Quansah,2022,False,64.0,VERIFIED_OK,"Verified in open-access PMC9232610: 22 synoptic stations in Ghana, RMSE 0.13-0.46 kWh/m2/d (coastal mean 0.30, MBE +0.13)."
+Peer_Reviewed_DOI,rodrigues2021evaluation,10.3390/agronomy11061207,200,Rodrigues,2021,False,152.0,VERIFIED_OK,"Verified verbatim in abstract: 14 stations Southern Portugal, R2 > 0.82, raw NRMSE 8-20%, bias-corrected Rs NRMSE = 11.2%."
+Peer_Reviewed_DOI,sayago2020daily,10.1080/01431161.2019.1650986,200,Sayago,2019,False,41.0,VERIFIED_OK,"Verified verbatim in abstract: 31 Spanish stations (2000-2017), R2 = 0.85-0.96, clear-sky R2 = 0.96 & RMSE = 1.78 MJ/m2/d (~0.49 kWh/m2/d)."
+Peer_Reviewed_DOI,voyant2017machine,10.1016/j.renene.2016.12.095,200,Voyant,2017,False,2212.0,VERIFIED_OK,Canonical review of machine learning models for solar radiation forecasting & relative RMSE gains.
+Peer_Reviewed_DOI,breiman2001random,10.1023/a:1010933404324,200,Breiman,2001,False,171900.0,VERIFIED_OK,Foundational Random Forest bagging tree ensemble paper.
+Peer_Reviewed_DOI,chen2016xgboost,10.1145/2939672.2939785,200,Chen,2016,False,77648.0,VERIFIED_OK,Foundational regularized Gradient Boosted Decision Trees (XGBoost) paper.
+Peer_Reviewed_DOI,lundberg2020local,10.1038/s42256-019-0138-9,200,Lundberg,2020,False,14352.0,VERIFIED_OK,Exact polynomial-time TreeSHAP algorithm for tree ensemble explainability.
+Peer_Reviewed_DOI,diebold1995comparing,10.1080/07350015.1995.10524599,200,Diebold,1995,False,7769.0,VERIFIED_OK,Foundational Diebold-Mariano predictive accuracy test under serial correlation.
+Peer_Reviewed_DOI,harvey1997testing,10.1016/s0169-2070(96)00719-4,200,Harvey,1997,False,2744.0,VERIFIED_OK,Harvey-Leybourne-Newbold finite-sample correction for Diebold-Mariano test.
+Peer_Reviewed_DOI,lei2018distribution,10.1080/01621459.2017.1307116,200,Lei,2018,False,2283.0,VERIFIED_OK,Foundational distribution-free Split Conformal Prediction intervals for regression.
+Peer_Reviewed_DOI,bui2022curtailment,10.1016/j.epsr.2022.108706,200,Bui,2022,False,31.0,VERIFIED_OK,Peer-reviewed study on GHI-based solar power forecasting in Vietnam.
+Peer_Reviewed_DOI,safari2026solar1,10.55164/ajstr.v29i7.262134,200,Safari,2026,False,0.0,VERIFIED_OK,Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef.
+Peer_Reviewed_DOI,nguyen2025solar2,10.31130/ud-jst.2025.23(9d).569e,200,Nguyen,2025,False,2.0,VERIFIED_OK,Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef.
+Peer_Reviewed_DOI,nguyen2025solar3,10.64032/mca.v29i1.263,200,Nguyen,2025,False,1.0,VERIFIED_OK,Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef.
+Peer_Reviewed_DOI,riyanto2026solar4,10.63158/journalisi.v8i5.1778,200,Riyanto,2026,False,0.0,VERIFIED_OK,"Verified verbatim in abstract: 10 Central Java stations (17,072 station-days), raw NASA POWER RMSE = 3.398 MJ/m2/d (~0.944 kWh/m2/d); warns against simultaneous sunshine leakage."
+Technical_Standard_URL,nasapower_methodology_2026,https://power.larc.nasa.gov/docs/methodology/,200,NASA Langley Research Center (LaRC),2025,False,,VERIFIED_OK,Live URL verified with access date 2026-11-30.
+Technical_Standard_URL,nasapower_portal_2026,https://power.larc.nasa.gov/,200,NASA Langley Research Center (LaRC),2025,False,,VERIFIED_OK,Live URL verified with access date 2026-11-30.
+Technical_Standard_URL,bsrn_network_2026,https://bsrn.awi.de/,200,World Climate Research Programme (WCRP) BSRN,2025,False,,VERIFIED_OK,Live URL verified with access date 2026-11-30.

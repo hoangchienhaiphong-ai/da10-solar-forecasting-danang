@@ -1,5 +1,12 @@
 # NHẬT KÝ ĐIỀU CHỈNH SO VỚI ĐĂNG KÝ TRƯỚC (`deviations.md`)
 
-Tài liệu này theo dõi mọi điểm điều chỉnh kỹ thuật (nếu phát sinh) sau thời điểm `git commit` bản đăng ký trước `prereg/PreRegistration_DA10.md`.
+Tài liệu này ghi nhận trung thực mọi cập nhật kỹ thuật hoặc trình bày phát sinh sau thời điểm `git commit` khóa bản đăng ký trước `prereg/PreRegistration_DA10.md` (`commit bc6d524efdb73b1fcf4ee52b2fff937b483cdd14`, lúc `2026-11-30 10:42:18 +0700`).
 
-- **Trạng thái khởi tạo (Pha 1):** `0` sai lệch — Toàn bộ đặc tả trong `PreRegistration_DA10.md` đang được giữ nguyên vẹn trước khi viết mã đánh giá tập Test.
+## 1. Đối với thiết kế thực nghiệm, siêu tham số và tập kiểm tra (`Test 2024–2025`)
+- **Không có sai lệch phương pháp luận (0 deviations):** Toàn bộ câu hỏi nghiên cứu (`RQ1–RQ3`), hệ giả thuyết (`H1a`, `H1b` với ngưỡng `X = 5,0%`, `H2a`, `H2b`), 30 đặc trưng đầu vào, quy tắc tách tập theo `target_date`, cấu hình `TimeSeriesSplit(n_splits=5, gap=1)`, ngân sách `n_iter = 20`, 5 hạt giống `[42, 123, 456, 789, 2026]` và quy trình kiểm định `DM-HAC-HLN` + `Holm` đều được thực thi đúng như bản đăng ký trước.
+- **Xác minh lịch sử chạy tập Test:** Đối chiếu `git diff b6a91309e9 af8e5f1545 -- results/` xác nhận 100% các tệp kết quả định lượng (`results/*.csv`, `results/*.json`) không thay đổi giữa hai lần đóng gói tài liệu buổi sáng ngày `30/11/2026` (commit thứ hai chỉ chỉnh sửa 6 dòng định dạng báo cáo và 31 dòng kiểm tra trong `verify_submission.py`).
+
+## 2. Các điều chỉnh trình bày & đóng gói ở vòng rà soát chất lượng (tối `30/11/2026`)
+1. **Tách riêng kịch bản hỗ trợ định dạng sang `tools/`:** Các tệp sinh bản nháp tài liệu (`build_thesis_docx.py`, `build_slides.py`, `generate_cards_and_docs.py`, `build_notebook.py`, `package_submission.py`) được chuyển từ `src/` sang `tools/` và loại khỏi gói `_FileNguon.zip` để thư mục `src/` chỉ chứa thuần túy mã nguồn khoa học tái lập dữ liệu – mô hình – kiểm định.
+2. **Tái xuất nhãn biểu đồ dễ đọc khi in A4 (`src/plotting.py`):** Tăng cỡ chữ tiêu đề/trục/nhãn của 8 biểu đồ 300 DPI và chuyển dấu thập phân trên nhãn sang dấu phẩy tiếng Việt từ chính các tệp `results/*.csv` đã đóng băng (không huấn luyện lại mô hình và không tính lại tập Test).
+3. **Chuẩn hóa hình thức tiểu luận, thẻ mô hình/dữ liệu và slide:** Đồng bộ 100% phông chữ `Times New Roman`, chuyển dấu thập phân bảng số liệu sang dấu phẩy tiếng Việt, bổ sung trường tự động `SEQ`/`TOC` cho Danh mục bảng – hình, hiệu đính diễn đạt chính xác số liệu Rutan et al. (2015) (phân biệt rõ độ lệch trung bình tháng `+3,0 W/m²` với độ lệch chuẩn tương đối tháng `5,7%` và độ lệch chuẩn ngày `31,0 W/m² ≈ 15,3%`), và ghi đúng cơ sở dữ liệu tìm kiếm thực tế (`CrossRef` & `OpenAlex`).
