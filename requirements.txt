@@ -14,6 +14,7 @@ seaborn==0.13.2
 # Data Acquisition & System Profiling
 requests==2.32.3
 urllib3==2.2.3
+chardet==5.2.0
 psutil==6.1.0
 
 # Reproducible Notebook & Automated Testing

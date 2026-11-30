@@ -1,0 +1,8 @@
+{
+  "xgb_pairwise_seed_spearman_mean": 0.9855394883203559,
+  "xgb_pairwise_seed_spearman_min": 0.9759733036707454,
+  "rf_pairwise_seed_spearman_mean": 0.9802002224694103,
+  "rf_pairwise_seed_spearman_min": 0.9737486095661846,
+  "xgb_vs_rf_spearman_rho": 0.857174638487208,
+  "xgb_vs_rf_spearman_p": 1.4707547082666875e-09
+}

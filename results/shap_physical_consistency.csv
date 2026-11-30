@@ -1,0 +1,5 @@
+feature,expected_sign,xgb_spearman_rho,xgb_p_value,xgb_consistent,rf_spearman_rho,rf_p_value,rf_consistent,physical_mechanism
+CLOUD_AMT_t,negative,-0.9637760043107931,0.0,True,-0.9159885712050749,2.301318970944322e-291,True,Độ che phủ mây cao làm tăng phản xạ/hấp thụ mây -> giảm bức xạ mặt đất
+RH2M_t,negative,0.35707065865113935,2.102802434239872e-23,False,-0.6550285587341822,8.510159944532611e-91,True,Độ ẩm cao gắn với cột hơi nước dày & mây tầng thấp -> giảm bức xạ mặt đất
+TOA_SW_DWN_next,positive,0.9532932805415824,0.0,True,0.866981745147813,1.0676440908792485e-222,True,Bức xạ đỉnh khí quyển ngày t+1 cao -> nâng trần năng lượng bức xạ tới mặt đất
+DTR_t,positive,0.48645424261744663,1.088494389125397e-44,True,0.6346226465201347,1.194099969690331e-83,True,"Biên độ nhiệt ngày cao phản ánh bầu trời quang mây, phát xạ sóng dài mạnh -> tăng bức xạ"

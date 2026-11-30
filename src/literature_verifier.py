@@ -135,13 +135,13 @@ TECHNICAL_DOCS = [
         "note": "Official documentation of CERES SYN1deg and MERRA-2 data sources in NASA POWER.",
     },
     {
-        "cite_key": "nasapower_sources_2026",
-        "title": "NASA POWER Project Data Sources and CERES SYN1deg / MERRA-2 Specifications",
+        "cite_key": "nasapower_portal_2026",
+        "title": "NASA POWER Project Data Portal: CERES SYN1deg and MERRA-2 Renewable Energy Community Dataset",
         "author": "{NASA Langley Research Center (LaRC)}",
         "year": "2025",
-        "url": "https://power.larc.nasa.gov/docs/methodology/data/sources/",
+        "url": "https://power.larc.nasa.gov/",
         "accessed": "2026-11-30",
-        "note": "Official NASA POWER data source specifications for CERES SYN1deg (1x1 deg) and GMAO MERRA-2 (0.5x0.625 deg).",
+        "note": "Official NASA LaRC POWER Project portal providing CERES SYN1deg (1x1 deg) and GMAO MERRA-2 (0.5x0.625 deg) daily series.",
     },
     {
         "cite_key": "bsrn_network_2026",
