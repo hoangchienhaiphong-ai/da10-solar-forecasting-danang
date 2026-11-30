@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -23,6 +24,7 @@ from typing import Any
 
 import docx
 import fitz
+import numpy as np
 import pandas as pd
 from PIL import Image
 from pptx import Presentation
@@ -61,10 +63,17 @@ def test_1_venv_leakage_and_notebook() -> str:
     assert res_pytest.returncode == 0, f"Pytest failed:\n{res_pytest.stdout}\n{res_pytest.stderr}"
     assert "5 passed" in res_pytest.stdout, f"Expected 5 passed tests, got:\n{res_pytest.stdout}"
 
-    # 3. Execute full Jupyter Notebook from raw data into temporary output file
-    nb_in = PROJECT_ROOT / "notebooks" / "DA10_Solar_Forecasting_DaNang.ipynb"
+    # 3. Execute full Jupyter Notebook from ONLY raw data + code in an isolated clean room
     with tempfile.TemporaryDirectory() as tmp_dir:
-        nb_out = Path(tmp_dir) / "verified_executed.ipynb"
+        clean_ws = Path(tmp_dir) / "da10_clean_room"
+        shutil.copytree(PROJECT_ROOT / "src", clean_ws / "src")
+        shutil.copytree(PROJECT_ROOT / "tests", clean_ws / "tests")
+        shutil.copytree(PROJECT_ROOT / "data" / "raw", clean_ws / "data" / "raw")
+        (clean_ws / "notebooks").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(PROJECT_ROOT / "pytest.ini", clean_ws / "pytest.ini")
+        nb_clean = clean_ws / "notebooks" / "DA10_Solar_Forecasting_DaNang.ipynb"
+        shutil.copy2(PROJECT_ROOT / "notebooks" / "DA10_Solar_Forecasting_DaNang.ipynb", nb_clean)
+
         res_nb = subprocess.run(
             [
                 sys.executable,
@@ -73,18 +82,22 @@ def test_1_venv_leakage_and_notebook() -> str:
                 "--to",
                 "notebook",
                 "--execute",
+                "--inplace",
                 "--ExecutePreprocessor.timeout=600",
-                "--output",
-                str(nb_out),
-                str(nb_in),
+                str(nb_clean),
             ],
-            cwd=str(PROJECT_ROOT),
+            cwd=str(clean_ws / "notebooks"),
             env=env,
             capture_output=True,
             text=True,
         )
-        assert res_nb.returncode == 0, f"Notebook execution failed:\n{res_nb.stdout}\n{res_nb.stderr}"
-        assert nb_out.exists() and nb_out.stat().st_size > 100_000
+        assert res_nb.returncode == 0, f"Notebook clean-room execution failed:\n{res_nb.stdout}\n{res_nb.stderr}"
+
+        # Verify clean-room execution reproduced exact deterministic metrics from raw data
+        clean_main = pd.read_csv(clean_ws / "results" / "test_main_metrics.csv")
+        repo_main = pd.read_csv(PROJECT_ROOT / "results" / "test_main_metrics.csv")
+        np.testing.assert_allclose(clean_main["RMSE"].to_numpy(), repo_main["RMSE"].to_numpy(), rtol=0.0, atol=1e-10)
+        np.testing.assert_allclose(clean_main["SS_smart"].to_numpy(), repo_main["SS_smart"].to_numpy(), rtol=0.0, atol=1e-10)
 
     # 4. Verify all CSV tables and 8 300-DPI PNG figures
     expected_csvs = [
