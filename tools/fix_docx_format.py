@@ -1,9 +1,6 @@
-"""Post-process any `.docx` thesis file to enforce 100% Times New Roman (including OpenXML docDefaults & theme1.xml),
-repeating table headers, non-splitting table rows, updated Word COM fields (TOC, List of Tables/Figures, SEQ, PAGE),
+"""Post-process `.docx` thesis files to enforce 100% Times New Roman (including OpenXML docDefaults & theme1.xml),
+clean TOC / List of Tables / List of Figures formatting, non-splitting tables, updated Word COM fields,
 and export a verified `.pdf` while auditing page counts and embedded PDF fonts.
-
-Usage:
-    ..\.venv_da10\Scripts\python.exe tools/fix_docx_format.py --docx <path_to.docx> [--pdf <path_to.pdf>]
 """
 
 from __future__ import annotations
@@ -16,7 +13,6 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
-import docx
 from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -45,7 +41,7 @@ def _force_rfonts_tnr(rpr_elem) -> None:
 
 
 def _patch_theme_xml_to_tnr(docx_path: Path) -> None:
-    """Replace Calibri/Cambria inside word/theme/theme1.xml so Word never falls back to theme Calibri/Cambria."""
+    """Replace Calibri/Cambria inside word/theme/theme1.xml so Word never falls back to Calibri/Cambria."""
     with tempfile.NamedTemporaryFile(delete=False, suffix=".docx") as tmp:
         tmp_path = Path(tmp.name)
     try:
@@ -63,19 +59,17 @@ def _patch_theme_xml_to_tnr(docx_path: Path) -> None:
             tmp_path.unlink()
 
 
-def enforce_docx_xml_standards(docx_path: Path) -> None:
+def enforce_docx_xml_standards(docx_path: Path, clean_tof_runs: bool = False) -> None:
     doc = Document(str(docx_path))
 
-    # 1. Strip theme font bindings in styles.xml (including docDefaults!) and enforce black color on headings/captions
     styles_root = doc.styles.element
     for rpr in styles_root.iter(qn("w:rPr")):
         _force_rfonts_tnr(rpr)
         color_el = rpr.find(qn("w:color"))
         if color_el is not None:
-            if qn("w:themeColor") in color_el.attrib:
-                del color_el.attrib[qn("w:themeColor")]
-            if qn("w:themeShade") in color_el.attrib:
-                del color_el.attrib[qn("w:themeShade")]
+            for k in (qn("w:themeColor"), qn("w:themeShade")):
+                if k in color_el.attrib:
+                    del color_el.attrib[k]
             color_el.set(qn("w:val"), "000000")
 
     for style_name, pt_size, is_bold, is_italic in [
@@ -83,7 +77,7 @@ def enforce_docx_xml_standards(docx_path: Path) -> None:
         ("Heading 1", 14.0, True, False),
         ("Heading 2", 13.0, True, False),
         ("Heading 3", 13.0, True, True),
-        ("Caption", 12.0, False, False),
+        ("Caption", 11.5, False, False),
         ("Title", 15.0, True, False),
     ]:
         if style_name in doc.styles:
@@ -95,15 +89,37 @@ def enforce_docx_xml_standards(docx_path: Path) -> None:
             st.font.color.rgb = RGBColor(0, 0, 0)
             _force_rfonts_tnr(st._element.get_or_add_rPr())
 
-    # Ensure TOC / Table of Figures styles use Times New Roman when Word regenerates them
     for s in doc.styles:
-        if s.name and (s.name.lower().startswith("toc") or "figure" in s.name.lower() or "caption" in s.name.lower()):
+        sname = (s.name or "").lower()
+        if sname.startswith("toc") or "figure" in sname or "caption" in sname:
             if hasattr(s, "font") and s.font is not None:
                 s.font.name = "Times New Roman"
+                s.font.size = Pt(12.0)
+                s.font.bold = sname == "toc 1"
+                s.font.italic = False
                 s.font.color.rgb = RGBColor(0, 0, 0)
                 _force_rfonts_tnr(s._element.get_or_add_rPr())
+            if hasattr(s, "paragraph_format") and s.paragraph_format is not None:
+                s.paragraph_format.line_spacing = 1.22
+                s.paragraph_format.space_before = Pt(1.0)
+                s.paragraph_format.space_after = Pt(1.5)
 
-    # 2. Enforce Times New Roman on all body, table, header, and footer runs/paragraph properties
+    # Normalize generated TOC / Table of Figures paragraphs after Word COM updates fields
+    if clean_tof_runs:
+        for p in doc.paragraphs:
+            sname = (p.style.name or "").lower()
+            if sname.startswith("toc") or "figure" in sname:
+                p.paragraph_format.line_spacing = 1.22
+                p.paragraph_format.space_before = Pt(1.0)
+                p.paragraph_format.space_after = Pt(1.5)
+                is_toc1 = sname == "toc 1"
+                for r in p.runs:
+                    r.font.name = "Times New Roman"
+                    r.font.size = Pt(12.0)
+                    r.font.italic = False
+                    r.font.bold = is_toc1
+                    r.font.color.rgb = RGBColor(0, 0, 0)
+
     roots = [doc.element.body]
     for sec in doc.sections:
         roots.extend([sec.header._element, sec.footer._element, sec.first_page_header._element, sec.first_page_footer._element])
@@ -111,27 +127,34 @@ def enforce_docx_xml_standards(docx_path: Path) -> None:
         for rpr in root.iter(qn("w:rPr")):
             _force_rfonts_tnr(rpr)
 
-    # 3. Enforce repeating header row (<w:tblHeader/>) and row cantSplit (<w:cantSplit/>) on all tables
+    # Keep short/medium tables intact on a single page & repeat header rows if a huge table ever wraps
     for tbl in doc.tables:
+        n_rows = len(tbl.rows)
+        keep_whole_table = n_rows <= 13
         for row_idx, row in enumerate(tbl.rows):
             trPr = row._tr.get_or_add_trPr()
             if trPr.find(qn("w:cantSplit")) is None:
                 trPr.append(OxmlElement("w:cantSplit"))
             if row_idx == 0 and trPr.find(qn("w:tblHeader")) is None:
                 trPr.append(OxmlElement("w:tblHeader"))
+            if keep_whole_table and row_idx < n_rows - 1:
+                for cell in row.cells:
+                    for cp in cell.paragraphs:
+                        cp.paragraph_format.keep_with_next = True
 
     doc.save(str(docx_path))
     _patch_theme_xml_to_tnr(docx_path)
 
 
 def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> dict[str, Any]:
-    """Enforce XML standards, update all Word fields via COM, re-clean generated TOC runs, export PDF, and audit pages/fonts."""
+    """Enforce XML standards, update Word fields via COM, clean TOC/TOF styling, export PDF, and audit pages/fonts."""
     import fitz
     import pythoncom
     import win32com.client
 
-    enforce_docx_xml_standards(docx_path)
+    enforce_docx_xml_standards(docx_path, clean_tof_runs=False)
 
+    # Pass 1: Update TOC, LOT, LOF, SEQ, PAGE fields in Word COM
     pythoncom.CoInitialize()
     word = win32com.client.DispatchEx("Word.Application")
     word.Visible = False
@@ -145,8 +168,6 @@ def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> 
             tof.Update()
         doc_com.Repaginate()
         doc_com.Save()
-        pdf_path.parent.mkdir(parents=True, exist_ok=True)
-        doc_com.SaveAs(str(pdf_path.resolve()), FileFormat=17)
         doc_com.Close(0)
     finally:
         try:
@@ -154,6 +175,35 @@ def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> 
         except Exception:
             try:
                 word.Quit()
+            except Exception:
+                pass
+        pythoncom.CoUninitialize()
+
+    # Clean bold/italic inheritance on generated LOT/LOF entries so front-matter fits cleanly on 2 pages
+    enforce_docx_xml_standards(docx_path, clean_tof_runs=True)
+
+    # Pass 2: Repaginate (refresh page numbers if front-matter shrank) and export final PDF
+    pythoncom.CoInitialize()
+    word2 = win32com.client.DispatchEx("Word.Application")
+    word2.Visible = False
+    word2.DisplayAlerts = 0
+    try:
+        doc_com2 = word2.Documents.Open(str(docx_path.resolve()))
+        for toc in doc_com2.TablesOfContents:
+            toc.UpdatePageNumbers()
+        for tof in doc_com2.TablesOfFigures:
+            tof.UpdatePageNumbers()
+        doc_com2.Repaginate()
+        doc_com2.Save()
+        pdf_path.parent.mkdir(parents=True, exist_ok=True)
+        doc_com2.SaveAs(str(pdf_path.resolve()), FileFormat=17)
+        doc_com2.Close(0)
+    finally:
+        try:
+            word2.Quit(0)
+        except Exception:
+            try:
+                word2.Quit()
             except Exception:
                 pass
         pythoncom.CoUninitialize()
@@ -172,7 +222,7 @@ def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> 
             page_markers["toc_start"] = pno + 1
         if "PHẦN 1. MỞ ĐẦU" in txt and "1.1." in txt and "main_start" not in page_markers:
             page_markers["main_start"] = pno + 1
-        if "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN" in txt and "refl_start" not in page_markers and pno >= 4:
+        if "PHẦN 7. PHẢN TƯ PHƯƠNG PHÁP LUẬN" in txt and "refl_start" not in page_markers and pno >= 3:
             page_markers["refl_start"] = pno + 1
         if "TÀI LIỆU THAM KHẢO" in txt and "Breiman, L. (2001)" in txt and "ref_start" not in page_markers:
             page_markers["ref_start"] = pno + 1
@@ -181,6 +231,7 @@ def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> 
     pdf_doc.close()
 
     decl_pages = page_markers["toc_start"] - page_markers["decl_start"]
+    toc_pages = page_markers["main_start"] - page_markers["toc_start"]
     main_pages = page_markers["ref_start"] - page_markers["main_start"]
     refl_pages = page_markers["ref_start"] - page_markers.get("refl_start", page_markers["ref_start"] - 1)
     main_plus_decl = main_pages + decl_pages
@@ -191,6 +242,7 @@ def export_pdf_via_word_com_and_audit_pages(docx_path: Path, pdf_path: Path) -> 
         "total_pdf_pages": total_pages,
         "markers": page_markers,
         "decl_pages": decl_pages,
+        "toc_lot_lof_pages": toc_pages,
         "reflection_pages_span": refl_pages,
         "main_intro_to_reflection_pages": main_pages,
         "main_plus_decl_pages": main_plus_decl,
