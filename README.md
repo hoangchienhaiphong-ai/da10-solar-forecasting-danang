@@ -13,7 +13,7 @@
 - **Liên kết kho GitHub cá nhân (mở quyền xem công khai cho giảng viên):** `https://github.com/NguyenHuuLoc-25CNTT3/DA10-Solar-Forecasting-DaNang`
 - **Git Release Tag khớp tuyệt đối với gói `.zip` nộp bài:** `v1.0.0`
 - **Pre-Registration Root Commit Hash (khóa trước khi chạy tập Test):** `bc6d524efdb73b1fcf4ee52b2fff937b483cdd14` (`2026-11-30 10:42:18 +0700`)
-- **Pipeline & Results Frozen Commit Hash:** `b6a91309e9e30788d2671fd4bf6687aae02c1e5f`
+- **Pipeline & Results Frozen Commit Hash:** `af8e5f154523442b5df75df0afae885e011e1857`
 
 ---
 
