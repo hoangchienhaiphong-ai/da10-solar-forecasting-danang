@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & Jupyter
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# OS / temporary Word lock files
+~$*
+.DS_Store
+Thumbs.db

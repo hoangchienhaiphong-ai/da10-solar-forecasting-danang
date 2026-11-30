@@ -1,0 +1,960 @@
+{
+  "articles": [
+    {
+      "doi": "10.1016/j.solener.2020.04.019",
+      "http_status": 200,
+      "title": "Verification of deterministic solar forecasts",
+      "authors": [
+        {
+          "family": "Yang",
+          "given": "Dazhi"
+        },
+        {
+          "family": "Alessandrini",
+          "given": "Stefano"
+        },
+        {
+          "family": "Antonanzas",
+          "given": "Javier"
+        },
+        {
+          "family": "Antonanzas-Torres",
+          "given": "Fernando"
+        },
+        {
+          "family": "Badescu",
+          "given": "Viorel"
+        },
+        {
+          "family": "Beyer",
+          "given": "Hans Georg"
+        },
+        {
+          "family": "Blaga",
+          "given": "Robert"
+        },
+        {
+          "family": "Boland",
+          "given": "John"
+        },
+        {
+          "family": "Bright",
+          "given": "Jamie M."
+        },
+        {
+          "family": "Coimbra",
+          "given": "Carlos F.M."
+        },
+        {
+          "family": "David",
+          "given": "Mathieu"
+        },
+        {
+          "family": "Frimane",
+          "given": "Âzeddine"
+        },
+        {
+          "family": "Gueymard",
+          "given": "Christian A."
+        },
+        {
+          "family": "Hong",
+          "given": "Tao"
+        },
+        {
+          "family": "Kay",
+          "given": "Merlinde J."
+        },
+        {
+          "family": "Killinger",
+          "given": "Sven"
+        },
+        {
+          "family": "Kleissl",
+          "given": "Jan"
+        },
+        {
+          "family": "Lauret",
+          "given": "Philippe"
+        },
+        {
+          "family": "Lorenz",
+          "given": "Elke"
+        },
+        {
+          "family": "van der Meer",
+          "given": "Dennis"
+        },
+        {
+          "family": "Paulescu",
+          "given": "Marius"
+        },
+        {
+          "family": "Perez",
+          "given": "Richard"
+        },
+        {
+          "family": "Perpiñán-Lamigueiro",
+          "given": "Oscar"
+        },
+        {
+          "family": "Peters",
+          "given": "Ian Marius"
+        },
+        {
+          "family": "Reikard",
+          "given": "Gordon"
+        },
+        {
+          "family": "Renné",
+          "given": "David"
+        },
+        {
+          "family": "Saint-Drenan",
+          "given": "Yves-Marie"
+        },
+        {
+          "family": "Shuai",
+          "given": "Yong"
+        },
+        {
+          "family": "Urraca",
+          "given": "Ruben"
+        },
+        {
+          "family": "Verbois",
+          "given": "Hadrien"
+        },
+        {
+          "family": "Vignola",
+          "given": "Frank"
+        },
+        {
+          "family": "Voyant",
+          "given": "Cyril"
+        },
+        {
+          "family": "Zhang",
+          "given": "Jie"
+        }
+      ],
+      "first_author_family": "Yang",
+      "year": 2020,
+      "journal": "Solar Energy",
+      "volume": "210",
+      "issue": "",
+      "page": "20-37",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "yang2020verification",
+      "category": "Solar Forecasting Verification & Skill Score",
+      "role_note": "Standard deterministic solar forecast verification framework & Skill Score definition."
+    },
+    {
+      "doi": "10.1016/j.solener.2017.11.023",
+      "http_status": 200,
+      "title": "History and trends in solar irradiance and PV power forecasting: A preliminary assessment and review using text mining",
+      "authors": [
+        {
+          "family": "Yang",
+          "given": "Dazhi"
+        },
+        {
+          "family": "Kleissl",
+          "given": "Jan"
+        },
+        {
+          "family": "Gueymard",
+          "given": "Christian A."
+        },
+        {
+          "family": "Pedro",
+          "given": "Hugo T.C."
+        },
+        {
+          "family": "Coimbra",
+          "given": "Carlos F.M."
+        }
+      ],
+      "first_author_family": "Yang",
+      "year": 2018,
+      "journal": "Solar Energy",
+      "volume": "168",
+      "issue": "",
+      "page": "60-101",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "yang2018history",
+      "category": "Solar Forecasting Review & Benchmarks",
+      "role_note": "Comprehensive review of solar irradiance and PV forecasting methods and baselines."
+    },
+    {
+      "doi": "10.1115/1.4007496",
+      "http_status": 200,
+      "title": "Proposed Metric for Evaluation of Solar Forecasting Models",
+      "authors": [
+        {
+          "family": "Marquez",
+          "given": "Ricardo"
+        },
+        {
+          "family": "Coimbra",
+          "given": "Carlos F. M."
+        }
+      ],
+      "first_author_family": "Marquez",
+      "year": 2012,
+      "journal": "Journal of Solar Energy Engineering",
+      "volume": "135",
+      "issue": "1",
+      "page": "011016",
+      "type": "journal-article",
+      "abstract": "This work presents an alternative metric for evaluating the quality of solar forecasting models. Some conventional approaches use quantities such as the root-mean-square-error (RMSE) and/or correlation coefficients to evaluate model quality. The direct use of statistical quantities to assign forecasting quality can be misleading because these metrics do not convey a measure of the variability of the time-series for the solar irradiance data. In contrast, the quality metric proposed here, which is defined as the ratio of solar uncertainty to solar variability, compares the forecasting error with the solar variability directly. By making the forecasting error to variability comparisons for different time windows, we show that this ratio is essentially a statistical invariant for each forecast model employed, i.e., the ratio is preserved for widely different time horizons when the same time averaging periods are used, and therefore provides a robust way to compare solar forecasting skills. We employ the proposed metric to evaluate two new forecasting models proposed here, and compare their performances with a persistence model.",
+      "cite_key": "marquez2013proposed",
+      "category": "Solar Forecasting Skill Metric",
+      "role_note": "Foundational formulation of solar forecast skill score relative to persistence/smart persistence."
+    },
+    {
+      "doi": "10.1175/jtech-d-14-00165.1",
+      "http_status": 200,
+      "title": "CERES Synoptic Product: Methodology and Validation of Surface Radiant Flux",
+      "authors": [
+        {
+          "family": "Rutan",
+          "given": "David A."
+        },
+        {
+          "family": "Kato",
+          "given": "Seiji"
+        },
+        {
+          "family": "Doelling",
+          "given": "David R."
+        },
+        {
+          "family": "Rose",
+          "given": "Fred G."
+        },
+        {
+          "family": "Nguyen",
+          "given": "Le Trang"
+        },
+        {
+          "family": "Caldwell",
+          "given": "Thomas E."
+        },
+        {
+          "family": "Loeb",
+          "given": "Norman G."
+        }
+      ],
+      "first_author_family": "Rutan",
+      "year": 2015,
+      "journal": "Journal of Atmospheric and Oceanic Technology",
+      "volume": "32",
+      "issue": "6",
+      "page": "1121-1143",
+      "type": "journal-article",
+      "abstract": "Abstract \n                   \n                    The Clouds and the Earth’s Radiant Energy System Synoptic (SYN1deg), edition 3, product provides climate-quality global 3-hourly 1° × 1°gridded top of atmosphere, in-atmosphere, and surface radiant fluxes. The in-atmosphere surface fluxes are computed hourly using a radiative transfer code based upon inputs from\n                     Terra \n                    and\n                     Aqua \n                    Moderate Resolution Imaging Spectroradiometer (MODIS), 3-hourly geostationary (GEO) data, and meteorological assimilation data from the Goddard Earth Observing System. The GEO visible and infrared imager calibration is tied to MODIS to ensure uniform MODIS-like cloud properties across all satellite cloud datasets. Computed surface radiant fluxes are compared to surface observations at 85 globally distributed land (37) and ocean buoy (48) sites as well as several other publicly available global surface radiant flux data products. Computed monthly mean downward fluxes from SYN1deg have a bias (standard deviation) of 3.0 W m\n                     −2 \n                    (5.7%) for shortwave and −4.0 W m\n                     −2 \n                    (2.9%) for longwave compared to surface observations. The standard deviation between surface downward shortwave flux calculations and observations at the 3-hourly time scale is reduced when the diurnal cycle of cloud changes is explicitly accounted for. The improvement is smaller fo",
+      "cite_key": "rutan2015ceres",
+      "category": "CERES SYN1deg Validation (BSRN)",
+      "role_note": "Official CERES SYN1deg surface radiative flux validation against 37 BSRN/land sites & 48 ocean buoys."
+    },
+    {
+      "doi": "10.1175/jcli-d-16-0758.1",
+      "http_status": 200,
+      "title": "The Modern-Era Retrospective Analysis for Research and Applications, Version 2 (MERRA-2)",
+      "authors": [
+        {
+          "family": "Gelaro",
+          "given": "Ronald"
+        },
+        {
+          "family": "McCarty",
+          "given": "Will"
+        },
+        {
+          "family": "Suárez",
+          "given": "Max J."
+        },
+        {
+          "family": "Todling",
+          "given": "Ricardo"
+        },
+        {
+          "family": "Molod",
+          "given": "Andrea"
+        },
+        {
+          "family": "Takacs",
+          "given": "Lawrence"
+        },
+        {
+          "family": "Randles",
+          "given": "Cynthia A."
+        },
+        {
+          "family": "Darmenov",
+          "given": "Anton"
+        },
+        {
+          "family": "Bosilovich",
+          "given": "Michael G."
+        },
+        {
+          "family": "Reichle",
+          "given": "Rolf"
+        },
+        {
+          "family": "Wargan",
+          "given": "Krzysztof"
+        },
+        {
+          "family": "Coy",
+          "given": "Lawrence"
+        },
+        {
+          "family": "Cullather",
+          "given": "Richard"
+        },
+        {
+          "family": "Draper",
+          "given": "Clara"
+        },
+        {
+          "family": "Akella",
+          "given": "Santha"
+        },
+        {
+          "family": "Buchard",
+          "given": "Virginie"
+        },
+        {
+          "family": "Conaty",
+          "given": "Austin"
+        },
+        {
+          "family": "da Silva",
+          "given": "Arlindo M."
+        },
+        {
+          "family": "Gu",
+          "given": "Wei"
+        },
+        {
+          "family": "Kim",
+          "given": "Gi-Kong"
+        },
+        {
+          "family": "Koster",
+          "given": "Randal"
+        },
+        {
+          "family": "Lucchesi",
+          "given": "Robert"
+        },
+        {
+          "family": "Merkova",
+          "given": "Dagmar"
+        },
+        {
+          "family": "Nielsen",
+          "given": "Jon Eric"
+        },
+        {
+          "family": "Partyka",
+          "given": "Gary"
+        },
+        {
+          "family": "Pawson",
+          "given": "Steven"
+        },
+        {
+          "family": "Putman",
+          "given": "William"
+        },
+        {
+          "family": "Rienecker",
+          "given": "Michele"
+        },
+        {
+          "family": "Schubert",
+          "given": "Siegfried D."
+        },
+        {
+          "family": "Sienkiewicz",
+          "given": "Meta"
+        },
+        {
+          "family": "Zhao",
+          "given": "Bin"
+        }
+      ],
+      "first_author_family": "Gelaro",
+      "year": 2017,
+      "journal": "Journal of Climate",
+      "volume": "30",
+      "issue": "14",
+      "page": "5419-5454",
+      "type": "journal-article",
+      "abstract": "The Modern-Era Retrospective Analysis for Research and Applications, version 2 (MERRA-2), is the latest atmospheric reanalysis of the modern satellite era produced by NASA’s Global Modeling and Assimilation Office (GMAO). MERRA-2 assimilates observation types not available to its predecessor, MERRA, and includes updates to the Goddard Earth Observing System (GEOS) model and analysis scheme so as to provide a viable ongoing climate analysis beyond MERRA’s terminus. While addressing known limitations of MERRA, MERRA-2 is also intended to be a development milestone for a future integrated Earth system analysis (IESA) currently under development at GMAO. This paper provides an overview of the MERRA-2 system and various performance metrics. Among the advances in MERRA-2 relevant to IESA are the assimilation of aerosol observations, several improvements to the representation of the stratosphere including ozone, and improved representations of cryospheric processes. Other improvements in the quality of MERRA-2 compared with MERRA include the reduction of some spurious trends and jumps related to changes in the observing system and reduced biases and imbalances in aspects of the water cycle. Remaining deficiencies are also identified. Production of MERRA-2 began in June 2014 in four processing streams and converged to a single near-real-time stream in mid-2015. MERRA-2 products are accessible online through the NASA Goddard Earth Sciences Data Information Services Center (GES DISC).",
+      "cite_key": "gelaro2017merra2",
+      "category": "MERRA-2 Reanalysis Foundation",
+      "role_note": "Canonical paper for NASA GMAO MERRA-2 meteorological reanalysis (0.5 x 0.625 deg)."
+    },
+    {
+      "doi": "10.1038/s41598-022-14126-9",
+      "http_status": 200,
+      "title": "Assessment of solar radiation resource from the NASA-POWER reanalysis products for tropical climates in Ghana towards clean energy application",
+      "authors": [
+        {
+          "family": "Quansah",
+          "given": "Alfred Dawson"
+        },
+        {
+          "family": "Dogbey",
+          "given": "Felicia"
+        },
+        {
+          "family": "Asilevi",
+          "given": "Prince Junior"
+        },
+        {
+          "family": "Boakye",
+          "given": "Patrick"
+        },
+        {
+          "family": "Darkwah",
+          "given": "Lawrence"
+        },
+        {
+          "family": "Oduro-Kwarteng",
+          "given": "Sampson"
+        },
+        {
+          "family": "Sokama-Neuyam",
+          "given": "Yen Adams"
+        },
+        {
+          "family": "Mensah",
+          "given": "Patrick"
+        }
+      ],
+      "first_author_family": "Quansah",
+      "year": 2022,
+      "journal": "Scientific Reports",
+      "volume": "12",
+      "issue": "1",
+      "page": "10684",
+      "type": "journal-article",
+      "abstract": "Abstract \n                   \n                    In order to expand the output of solar power systems for efficient integration into the national grid, solar energy resource assessment at site is required. A major impediment however, is the widespread scarcity of radiometric measurements, which can be augmented by satellite observation. This paper assessed the suitability of satellite-based solar radiation resource retrieved from the NASA-POWER archives at\n                     \n                       \n                         $$0.5^\\circ \\times 0.5^\\circ$$ \n                         \n                           \n                             0 \n                             . \n                             \n                               5 \n                               ∘ \n                             \n                             × \n                             0 \n                             . \n                             \n                               5 \n                               ∘ \n                             \n                           \n                         \n                       \n                     \n                    spatial resolution over Ghana–West Africa, to develop a long-term source reference. The assessment is based on the criteria of comparison with estimations from sunshine duration measurement for 22 synoptic stations. Overall, the satellite-based data compared well with ground-based estimations by r = 0.6–0.94 ± 0.1. Spatiotemporally, the agreem",
+      "cite_key": "quansah2022assessment",
+      "category": "NASA POWER Validation in Tropical Climate",
+      "role_note": "Validation of daily NASA POWER solar radiation in tropical & coastal monsoon climates (MBE & RMSE)."
+    },
+    {
+      "doi": "10.3390/agronomy11061207",
+      "http_status": 200,
+      "title": "Evaluation of NASA POWER Reanalysis Products to Estimate Daily Weather Variables in a Hot Summer Mediterranean Climate",
+      "authors": [
+        {
+          "family": "Rodrigues",
+          "given": "Gonçalo C."
+        },
+        {
+          "family": "Braga",
+          "given": "Ricardo P."
+        }
+      ],
+      "first_author_family": "Rodrigues",
+      "year": 2021,
+      "journal": "Agronomy",
+      "volume": "11",
+      "issue": "6",
+      "page": "1207",
+      "type": "journal-article",
+      "abstract": "This study aims to evaluate NASA POWER reanalysis products for daily surface maximum (Tmax) and minimum (Tmin) temperatures, solar radiation (Rs), relative humidity (RH) and wind speed (Ws) when compared with observed data from 14 distributed weather stations across Alentejo Region, Southern Portugal, with a hot summer Mediterranean climate. Results showed that there is good agreement between NASA POWER reanalysis and observed data for all parameters, except for wind speed, with coefficient of determination (R2) higher than 0.82, with normalized root mean square error (NRMSE) varying, from 8 to 20%, and a normalized mean bias error (NMBE) ranging from –9 to 26%, for those variables. Based on these results, and in order to improve the accuracy of the NASA POWER dataset, two bias corrections were performed to all weather variables: one for the Alentejo Region as a whole; another, for each location individually. Results improved significantly, especially when a local bias correction is performed, with Tmax and Tmin presenting an improvement of the mean NRMSE of 6.6 °C (from 8.0 °C) and 16.1 °C (from 20.5 °C), respectively, while a mean NMBE decreased from 10.65 to 0.2%. Rs results also show a very high goodness of fit with a mean NRMSE of 11.2% and mean NMBE equal to 0.1%. Additionally, bias corrected RH data performed acceptably with an NRMSE lower than 12.1% and an NMBE below 2.1%. However, even when a bias correction is performed, Ws lacks the performance showed by the remain",
+      "cite_key": "rodrigues2021evaluation",
+      "category": "NASA POWER Daily Weather & Radiation Validation",
+      "role_note": "Quantitative MBE and RMSE evaluation of daily NASA POWER solar radiation against ground stations."
+    },
+    {
+      "doi": "10.1080/01431161.2019.1650986",
+      "http_status": 200,
+      "title": "Daily solar radiation from NASA-POWER product: assessing its accuracy considering atmospheric transparency",
+      "authors": [
+        {
+          "family": "Sayago",
+          "given": "Silvina"
+        },
+        {
+          "family": "Ovando",
+          "given": "Gustavo"
+        },
+        {
+          "family": "Almorox",
+          "given": "Javier"
+        },
+        {
+          "family": "Bocco",
+          "given": "Mónica"
+        }
+      ],
+      "first_author_family": "Sayago",
+      "year": 2019,
+      "journal": "International Journal of Remote Sensing",
+      "volume": "41",
+      "issue": "3",
+      "page": "897-910",
+      "type": "journal-article",
+      "abstract": "Satellite remote sensing in estimating solar energy budget components at the top of the atmosphere (TOA) level and at the terrestrial level plays a very important role in various types of applications. Solar radiation data are especially problematic because of a quite generalized lack of sufficient data in quantity and quality. Satellite images allow solving the problem of continuity or lack of solar radiation data. The objective of this work was to fit daily solar radiation from NASA-POWER (National Aeronautics and Space Administration – Prediction Of Worldwide Energy Resources), considering different intervals of atmospheric transparency index. The accuracy was assessed from the analysis of voluminous data-sets registered by meteorological ground stations, 31 in number, located in whole Spain, during the period from 2000 to 2017. Clearness index (KT) was calculated to define nine classes of cloud cover conditions. The study reveals that the degree of correlation between the satellite data and observatory data depends upon atmospheric conditions and the correlation accuracy improves for higher values of KT. The coefficients of determination (R2), considering all KT values, were between 0.85 and 0.96; particularly for clear days R2 = 0.96 and root-mean-square error equal to 1.78 MJ m−2 d−1 were obtained. Geographically, the better statistic values were located in the central region of the country. NASA-POWER shows potential to estimate solar radiation and that it is an import",
+      "cite_key": "sayago2020daily",
+      "category": "NASA POWER Daily Solar Radiation Accuracy by Clearness Index",
+      "role_note": "Evaluates NASA POWER daily solar radiation accuracy across clearness index Kt regimes."
+    },
+    {
+      "doi": "10.1016/j.renene.2016.12.095",
+      "http_status": 200,
+      "title": "Machine learning methods for solar radiation forecasting: A review",
+      "authors": [
+        {
+          "family": "Voyant",
+          "given": "Cyril"
+        },
+        {
+          "family": "Notton",
+          "given": "Gilles"
+        },
+        {
+          "family": "Kalogirou",
+          "given": "Soteris"
+        },
+        {
+          "family": "Nivet",
+          "given": "Marie-Laure"
+        },
+        {
+          "family": "Paoli",
+          "given": "Christophe"
+        },
+        {
+          "family": "Motte",
+          "given": "Fabrice"
+        },
+        {
+          "family": "Fouilloy",
+          "given": "Alexis"
+        }
+      ],
+      "first_author_family": "Voyant",
+      "year": 2017,
+      "journal": "Renewable Energy",
+      "volume": "105",
+      "issue": "",
+      "page": "569-582",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "voyant2017machine",
+      "category": "ML Solar Radiation Forecasting Review",
+      "role_note": "Canonical review of machine learning models for solar radiation forecasting & relative RMSE gains."
+    },
+    {
+      "doi": "10.1023/a:1010933404324",
+      "http_status": 200,
+      "title": "Random Forests",
+      "authors": [
+        {
+          "family": "Breiman",
+          "given": "Leo"
+        }
+      ],
+      "first_author_family": "Breiman",
+      "year": 2001,
+      "journal": "Machine Learning",
+      "volume": "45",
+      "issue": "1",
+      "page": "5-32",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "breiman2001random",
+      "category": "Random Forest Algorithm",
+      "role_note": "Foundational Random Forest bagging tree ensemble paper."
+    },
+    {
+      "doi": "10.1145/2939672.2939785",
+      "http_status": 200,
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "Tianqi"
+        },
+        {
+          "family": "Guestrin",
+          "given": "Carlos"
+        }
+      ],
+      "first_author_family": "Chen",
+      "year": 2016,
+      "journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "volume": "",
+      "issue": "",
+      "page": "785-794",
+      "type": "proceedings-article",
+      "abstract": "Tree boosting is a highly effective and widely used machine learning method. In this paper, we describe a scalable end-to-end tree boosting system called XGBoost, which is used widely by data scientists to achieve state-of-the-art results on many machine learning challenges. We propose a novel sparsity-aware algorithm for sparse data and weighted quantile sketch for approximate tree learning. More importantly, we provide insights on cache access patterns, data compression and sharding to build a scalable tree boosting system. By combining these insights, XGBoost scales beyond billions of examples using far fewer resources than existing systems.",
+      "cite_key": "chen2016xgboost",
+      "category": "XGBoost Algorithm",
+      "role_note": "Foundational regularized Gradient Boosted Decision Trees (XGBoost) paper."
+    },
+    {
+      "doi": "10.1038/s42256-019-0138-9",
+      "http_status": 200,
+      "title": "From local explanations to global understanding with explainable AI for trees",
+      "authors": [
+        {
+          "family": "Lundberg",
+          "given": "Scott M."
+        },
+        {
+          "family": "Erion",
+          "given": "Gabriel"
+        },
+        {
+          "family": "Chen",
+          "given": "Hugh"
+        },
+        {
+          "family": "DeGrave",
+          "given": "Alex"
+        },
+        {
+          "family": "Prutkin",
+          "given": "Jordan M."
+        },
+        {
+          "family": "Nair",
+          "given": "Bala"
+        },
+        {
+          "family": "Katz",
+          "given": "Ronit"
+        },
+        {
+          "family": "Himmelfarb",
+          "given": "Jonathan"
+        },
+        {
+          "family": "Bansal",
+          "given": "Nisha"
+        },
+        {
+          "family": "Lee",
+          "given": "Su-In"
+        }
+      ],
+      "first_author_family": "Lundberg",
+      "year": 2020,
+      "journal": "Nature Machine Intelligence",
+      "volume": "2",
+      "issue": "1",
+      "page": "56-67",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "lundberg2020local",
+      "category": "SHAP TreeExplainer",
+      "role_note": "Exact polynomial-time TreeSHAP algorithm for tree ensemble explainability."
+    },
+    {
+      "doi": "10.1080/07350015.1995.10524599",
+      "http_status": 200,
+      "title": "Comparing Predictive Accuracy",
+      "authors": [
+        {
+          "family": "Diebold",
+          "given": "Francis X."
+        },
+        {
+          "family": "Mariano",
+          "given": "Roberto S."
+        }
+      ],
+      "first_author_family": "Diebold",
+      "year": 1995,
+      "journal": "Journal of Business & Economic Statistics",
+      "volume": "13",
+      "issue": "3",
+      "page": "253-263",
+      "type": "journal-article",
+      "abstract": "We propose and evaluate explicit tests of the null hypothesis of no difference in the accuracy of two competing forecasts. In contrast to previously developed tests, a wide variety of accuracy measures can be used (in particular, the loss function need not be quadratic and need not even be symmetric), and forecast errors can be non-Gaussian, nonzero mean, serially correlated, and contemporaneously correlated. Asymptotic and exact finite-sample tests are proposed, evaluated, and illustrated.",
+      "cite_key": "diebold1995comparing",
+      "category": "Forecast Comparison Statistical Test",
+      "role_note": "Foundational Diebold-Mariano predictive accuracy test under serial correlation."
+    },
+    {
+      "doi": "10.1016/s0169-2070(96)00719-4",
+      "http_status": 200,
+      "title": "Testing the equality of prediction mean squared errors",
+      "authors": [
+        {
+          "family": "Harvey",
+          "given": "David"
+        },
+        {
+          "family": "Leybourne",
+          "given": "Stephen"
+        },
+        {
+          "family": "Newbold",
+          "given": "Paul"
+        }
+      ],
+      "first_author_family": "Harvey",
+      "year": 1997,
+      "journal": "International Journal of Forecasting",
+      "volume": "13",
+      "issue": "2",
+      "page": "281-291",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "harvey1997testing",
+      "category": "HLN Finite-Sample Modification of DM Test",
+      "role_note": "Harvey-Leybourne-Newbold finite-sample correction for Diebold-Mariano test."
+    },
+    {
+      "doi": "10.1080/01621459.2017.1307116",
+      "http_status": 200,
+      "title": "Distribution-Free Predictive Inference for Regression",
+      "authors": [
+        {
+          "family": "Lei",
+          "given": "Jing"
+        },
+        {
+          "family": "G’Sell",
+          "given": "Max"
+        },
+        {
+          "family": "Rinaldo",
+          "given": "Alessandro"
+        },
+        {
+          "family": "Tibshirani",
+          "given": "Ryan J."
+        },
+        {
+          "family": "Wasserman",
+          "given": "Larry"
+        }
+      ],
+      "first_author_family": "Lei",
+      "year": 2018,
+      "journal": "Journal of the American Statistical Association",
+      "volume": "113",
+      "issue": "523",
+      "page": "1094-1111",
+      "type": "journal-article",
+      "abstract": "We develop a general framework for distribution-free predictive inference in regression, using conformal inference. The proposed methodology allows for the construction of a prediction band for the response variable using any estimator of the regression function. The resulting prediction band preserves the consistency properties of the original estimator under standard assumptions, while guaranteeing finite-sample marginal coverage even when these assumptions do not hold. We analyze and compare, both empirically and theoretically, the two major variants of our conformal framework: full conformal inference and split conformal inference, along with a related jackknife method. These methods offer different tradeoffs between statistical accuracy (length of resulting prediction intervals) and computational efficiency. As extensions, we develop a method for constructing valid in-sample prediction intervals called rank-one-out conformal inference, which has essentially the same computational efficiency as split conformal inference. We also describe an extension of our procedures for producing prediction bands with locally varying length, to adapt to heteroscedasticity in the data. Finally, we propose a model-free notion of variable importance, called leave-one-covariate-out or LOCO inference. Accompanying this article is an R package conformalInference that implements all of the proposals we have introduced. In the spirit of reproducibility, all of our empirical results can also be ",
+      "cite_key": "lei2018distribution",
+      "category": "Split Conformal Prediction for Regression",
+      "role_note": "Foundational distribution-free Split Conformal Prediction intervals for regression."
+    },
+    {
+      "doi": "10.1016/j.epsr.2022.108706",
+      "http_status": 200,
+      "title": "Forecasting energy output of a solar power plant in curtailment condition based on LSTM using P/GHI coefficient and validation in training process, a case study in Vietnam",
+      "authors": [
+        {
+          "family": "Bui",
+          "given": "Linh Duy"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Ninh Quang"
+        },
+        {
+          "family": "Doan",
+          "given": "Binh Van"
+        },
+        {
+          "family": "Sanseverino",
+          "given": "Eleonora Riva"
+        }
+      ],
+      "first_author_family": "Bui",
+      "year": 2022,
+      "journal": "Electric Power Systems Research",
+      "volume": "213",
+      "issue": "",
+      "page": "108706",
+      "type": "journal-article",
+      "abstract": "",
+      "cite_key": "bui2022curtailment",
+      "category": "Vietnam Solar Forecasting Empirical Study",
+      "role_note": "Peer-reviewed study on GHI-based solar power forecasting in Vietnam."
+    },
+    {
+      "doi": "10.55164/ajstr.v29i7.262134",
+      "http_status": 200,
+      "title": "Comparative Analysis of Forecasting Models for Hourly Solar Irradiance in Southern Thailand",
+      "authors": [
+        {
+          "family": "Safari",
+          "given": "Mojtaba"
+        },
+        {
+          "family": "Aksornniem",
+          "given": "Suttipan"
+        },
+        {
+          "family": "Srirugsa",
+          "given": "Tanawat"
+        },
+        {
+          "family": "Su-hren",
+          "given": "Wiwat"
+        },
+        {
+          "family": "Kaewpoung",
+          "given": "Supachai"
+        }
+      ],
+      "first_author_family": "Safari",
+      "year": 2026,
+      "journal": "ASEAN Journal of Scientific and Technological Reports",
+      "volume": "29",
+      "issue": "7",
+      "page": "e262134",
+      "type": "journal-article",
+      "abstract": "Accurate forecasting of short-term solar irradiance is essential to optimize energy supply, improve grid stability, and increase the economic viability of photovoltaic systems. This study compares several forecasting models for predicting hourly solar irradiance using real-world data from Southern Thailand. Eight models were evaluated, including six forecasting models (Prophet, LSTM, GRU, XGBoost, Random Forest, and SARIMA with walk-forward validation) and two benchmarks (Naive and Seasonal Naive), using RMSE, MAE, and MAPE metrics. The results demonstrate that ensemble-based machine learning models significantly outperformed traditional statistical and deep learning approaches. Specifically, XGBoost achieved the best performance with RMSE of 79.43 W/m2, MAE of 59.63 W/m2, and MAPE of 30.07%, followed closely by Random Forest with RMSE of 83.00 W/m2 and MAPE of 29.36%. Compared to the best benchmark model, XGBoost reduced RMSE by 50.3% and MAPE by 47.1%. The GRU model outperformed LSTM, demonstrating greater efficiency in capturing short-term temporal dependencies. The findings confirm that ensemble methods effectively capture complex temporal patterns and nonlinear meteorological dependencies, making them highly suitable for real-time solar forecasting applications in tropical climates.",
+      "cite_key": "safari2026solar1",
+      "category": "Vietnam / Southeast Asia Solar Forecasting",
+      "role_note": "Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef."
+    },
+    {
+      "doi": "10.31130/ud-jst.2025.23(9d).569e",
+      "http_status": 200,
+      "title": "Machine learning-based estimation of power output in solar photovoltaic systems under real-world conditions",
+      "authors": [
+        {
+          "family": "Nguyen",
+          "given": "Kim Anh"
+        },
+        {
+          "family": "Do",
+          "given": "Doan Tuan Hung"
+        },
+        {
+          "family": "Trinh",
+          "given": "Hoang Khoa"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Ngoc Khai"
+        },
+        {
+          "family": "Doan",
+          "given": "Ngoc Bao"
+        }
+      ],
+      "first_author_family": "Nguyen",
+      "year": 2025,
+      "journal": "The University of Danang - Journal of Science and Technology",
+      "volume": "",
+      "issue": "",
+      "page": "79-85",
+      "type": "journal-article",
+      "abstract": "Precise prediction of DC power output from photovoltaic (PV) systems under real conditions is essential for improving efficiency and detecting degradation. This paper presents a machine learning framework to forecast PV power using electrical signals (e.g., voltage and current) and environmental data (irradiance and temperature). Three regression models -eXtreme Gradient Boosting (XGBoost), Support Vector Regression (SVR), and Artificial Neural Networks (ANN) - were trained on 13,923 samples from a 455.4 kWp solar PV plant in central Vietnam. The XGBoost model delivered the best performance with R² = 0.9998, mean absolute error (MAE) = 1.62 kWh, and root mean square error (RMSE) = 2.209 kWh, outperforming conventional methods. Additionally, the low computational demand of the developed model allows implementation on affordable hardware platforms, such as Raspberry Pi 4, enabling practical real-time monitoring and timely detection of PV performance degradation due to factors like panel defects, natural aging, and dust accumulation.",
+      "cite_key": "nguyen2025solar2",
+      "category": "Vietnam / Southeast Asia Solar Forecasting",
+      "role_note": "Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef."
+    },
+    {
+      "doi": "10.64032/mca.v29i1.263",
+      "http_status": 200,
+      "title": "Empirical mode decomposition-based OS-ELM for short-term solar irradiance forecasting: A case study in Hanoi",
+      "authors": [
+        {
+          "family": "Nguyen",
+          "given": "Thi Hoai Thu"
+        },
+        {
+          "family": "Phan",
+          "given": "Quoc Bao"
+        }
+      ],
+      "first_author_family": "Nguyen",
+      "year": 2025,
+      "journal": "Journal of Measurement, Control, and Automation",
+      "volume": "29",
+      "issue": "1",
+      "page": "39-46",
+      "type": "journal-article",
+      "abstract": "Solar irradiation forecasting is vital for the growth of renewable energy sources. In this paper, we propose a hybrid model that integrates Empirical Mode Decomposition (EMD) and an online sequential extreme learning machine (OS-ELM) for multiple steps ahead forecasting of solar irradiation. Initially, the solar irradiation dataset is processed and cleaned. Then, using the EMD model combined with the autocorrelation function, the cleaned dataset is decomposed into several Intrinsic Mode Functions (IMFs) and white noise, which is removed. Each IMF is subsequently predicted using OS-ELM. The final solar irradiation forecast is derived by aggregating the predictions from all Intrinsic Mode Functions (IMFs). The model's performance was assessed through forecasting solar irradiation in Hanoi, using weather data from 2018. The data was collected at 1-hour intervals and utilized for single-step, 12-step, and 24-step ahead forecasts. The forecasting accuracy of the proposed model was compared with four other models, including both single and hybrid approaches: Bidirectional Long Short-Term Memory network, ELM, OS-ELM, and EMD-ELM. Two evaluation metrics of RMSE and MAE were used to assess the forecasting performance of the models. The computational results show that when the multi-step ahead increases, accuracy decreases. In any case, the proposed method outperforms the others, achieving the lowest error rates at 18,01 W/m2 for RMSE and 8,51 W/m2 for MAE at 24-step.",
+      "cite_key": "nguyen2025solar3",
+      "category": "Vietnam / Southeast Asia Solar Forecasting",
+      "role_note": "Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef."
+    },
+    {
+      "doi": "10.63158/journalisi.v8i5.1778",
+      "http_status": 200,
+      "title": "Comparative Machine Learning Bias Correction of Satellite-Derived Solar Irradiance at Tropical Stations in Central Java, Indonesia",
+      "authors": [
+        {
+          "family": "Riyanto",
+          "given": "Eko"
+        },
+        {
+          "family": "Setiawan",
+          "given": "Iwan"
+        },
+        {
+          "family": "Yudatama",
+          "given": "Uky"
+        }
+      ],
+      "first_author_family": "Riyanto",
+      "year": 2026,
+      "journal": "Journal of Information Systems and Informatics",
+      "volume": "8",
+      "issue": "5",
+      "page": "5891-5918",
+      "type": "journal-article",
+      "abstract": "Satellite-derived Global Horizontal Irradiance products carry systematic bias in tropical regions, so site-level correction is a prerequisite for their use where ground networks are sparse. This study compares bias-correction methods for NASA POWER daily irradiance in Central Java, Indonesia, and asks how much reported accuracy reflects algebraic dependence between predictors and the ground reference. Ten PUSDATARU stations were analysed over 2020–2024 (17,072 station-days; 8,459 from five exactly co-located stations). Random Forest, XGBoost, LightGBM, Elastic Net, and Quantile Mapping were trained chronologically (2020–2022/2023/2024) against persistence and climatology baselines, with preprocessing fitted on training data only, paired significance tests, leave-one-station-out validation, and SHAP attribution. Random Forest reduced RMSE from 3.398 to 2.674 MJ m⁻² day⁻¹ (21.3%), lowered mean bias from 0.988 to 0.221, and raised R² from 0.266 to 0.546; across ten stations XGBoost reduced error from 5.921 to 2.831. Differences among tree ensembles were not statistically robust, and the weighted ensemble gave no gain at the highest inference cost. Adding ground-observed sunshine as a predictor raised the coefficient of determination to 0.9994, identified as recovery of the Ångström–Prescott expression defining the reference (70.9% attribution). Near-perfect accuracies against sunshine-derived references therefore measure leakage, not skill; correction also failed to transfer spa",
+      "cite_key": "riyanto2026solar4",
+      "category": "Vietnam / Southeast Asia Solar Forecasting",
+      "role_note": "Regional tropical/monsoon solar radiation or PV forecasting study verified via CrossRef."
+    }
+  ],
+  "technical_docs": [
+    {
+      "cite_key": "nasapower_methodology_2026",
+      "title": "NASA POWER Project Methodology and Validation Documentation (API v2.10.5)",
+      "author": "{NASA Langley Research Center (LaRC)}",
+      "year": "2025",
+      "url": "https://power.larc.nasa.gov/docs/methodology/",
+      "accessed": "2026-11-30",
+      "note": "Official documentation of CERES SYN1deg and MERRA-2 data sources in NASA POWER.",
+      "http_status": 200
+    },
+    {
+      "cite_key": "nasapower_sources_2026",
+      "title": "NASA POWER Project Data Sources and CERES SYN1deg / MERRA-2 Specifications",
+      "author": "{NASA Langley Research Center (LaRC)}",
+      "year": "2025",
+      "url": "https://power.larc.nasa.gov/docs/methodology/data/sources/",
+      "accessed": "2026-11-30",
+      "note": "Official NASA POWER data source specifications for CERES SYN1deg (1x1 deg) and GMAO MERRA-2 (0.5x0.625 deg).",
+      "http_status": 404
+    },
+    {
+      "cite_key": "bsrn_network_2026",
+      "title": "Baseline Surface Radiation Network (BSRN): Global Reference Radiation Observations",
+      "author": "{World Climate Research Programme (WCRP) BSRN}",
+      "year": "2025",
+      "url": "https://bsrn.awi.de/",
+      "accessed": "2026-11-30",
+      "note": "Global ground-truth pyranometer benchmark network for satellite solar validation.",
+      "http_status": 200
+    }
+  ]
+}
