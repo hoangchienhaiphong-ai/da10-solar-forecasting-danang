@@ -194,12 +194,12 @@ def build_presentation(project_root: Path, out_pptx: Path) -> None:
     bg.fill.fore_color.rgb = NAVY
     bg.line.fill.background()
 
-    stripe = sc.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.8), Inches(2.05), Inches(2.4), Inches(0.08))
+    stripe = sc.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.8), Inches(1.88), Inches(2.6), Inches(0.07))
     stripe.fill.solid()
     stripe.fill.fore_color.rgb = ACCENT
     stripe.line.fill.background()
 
-    tb_cov = sc.shapes.add_textbox(Inches(0.8), Inches(0.75), Inches(11.7), Inches(6.0))
+    tb_cov = sc.shapes.add_textbox(Inches(0.8), Inches(0.72), Inches(11.7), Inches(6.1))
     tfc = tb_cov.text_frame
     tfc.word_wrap = True
 
@@ -213,7 +213,7 @@ def build_presentation(project_root: Path, out_pptx: Path) -> None:
     ru.font.color.rgb = RGBColor(253, 187, 132)
 
     p_sub = tfc.add_paragraph()
-    p_sub.space_after = Pt(28)
+    p_sub.space_after = Pt(38)
     rs = p_sub.add_run()
     rs.text = "TIỂU LUẬN & SẢN PHẨM KẾT THÚC HỌC PHẦN: PPNCKH TRONG KHTN (DỰ ÁN 10)"
     rs.font.name = FONT_NAME
@@ -221,15 +221,16 @@ def build_presentation(project_root: Path, out_pptx: Path) -> None:
     rs.font.color.rgb = RGBColor(215, 228, 240)
 
     p_tit = tfc.add_paragraph()
-    p_tit.space_after = Pt(30)
+    p_tit.line_spacing = 1.28
+    p_tit.space_after = Pt(28)
     rt = p_tit.add_run()
     rt.text = (
-        "Đánh giá đối chứng các mô hình học máy có giải thích (SHAP)\n"
-        "trong dự báo trước một ngày bức xạ mặt trời toàn phần mặt đất\n"
+        "Đánh giá đối chứng các mô hình học máy có giải thích (SHAP) "
+        "trong dự báo trước một ngày bức xạ mặt trời toàn phần mặt đất "
         "cho ô lưới NASA POWER bao thành phố Đà Nẵng (2015–2025)"
     )
     rt.font.name = FONT_NAME
-    rt.font.size = Pt(24)
+    rt.font.size = Pt(23)
     rt.font.bold = True
     rt.font.color.rgb = WHITE
 

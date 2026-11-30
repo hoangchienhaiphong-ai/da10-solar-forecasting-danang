@@ -285,7 +285,7 @@ def test_3_number_and_citation_traceability() -> str:
 
     uncited = []
     for fam, yr in sorted(expected_cite_tokens):
-        pattern = rf"\b{re.escape(fam)}\b[^()\n]{{0,35}}?\b{re.escape(yr)}\b"
+        pattern = rf"\b{re.escape(fam)}\b[^\n]{{0,40}}?\b{re.escape(yr)}\b"
         if not re.search(pattern, body_text):
             uncited.append(f"{fam} ({yr})")
     assert not uncited, f"Uncited references in .docx: {uncited}"
