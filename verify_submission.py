@@ -377,10 +377,14 @@ def test_4_word_formatting_and_com_page_count() -> str:
         assert abs(sec.top_margin.cm - 2.0) < 0.05
         assert abs(sec.bottom_margin.cm - 2.0) < 0.05
 
+    from docx.oxml.ns import qn
+
     normal = doc.styles["Normal"]
-    assert normal.font.name == "Times New Roman"
-    assert abs(normal.font.size.pt - 13.0) < 0.01
-    assert abs(normal.paragraph_format.line_spacing - 1.5) < 0.01
+    dd_rf = doc.styles.element.find(".//" + qn("w:docDefaults") + "//" + qn("w:rFonts"))
+    eff_font = normal.font.name or (dd_rf.get(qn("w:ascii")) if dd_rf is not None else None)
+    assert eff_font == "Times New Roman", f"Expected Times New Roman, got {eff_font}"
+    assert abs(normal.font.size.pt - 13.0) < 0.01, f"Expected 13pt, got {normal.font.size.pt}"
+    assert abs(normal.paragraph_format.line_spacing - 1.5) < 0.01, f"Expected 1.5 spacing, got {normal.paragraph_format.line_spacing}"
 
     xml_body = doc.element.body.xml
     assert 'TOC \\h \\z \\c "Bang"' in xml_body, "Missing dynamic List of Tables field"
