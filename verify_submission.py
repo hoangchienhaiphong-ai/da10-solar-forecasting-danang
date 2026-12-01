@@ -323,8 +323,15 @@ def test_3_number_and_citation_traceability() -> str:
         for cell in row.cells
     )
 
-    # Also verify tables 1..6 in DOCX contain ZERO English decimal dots like 1.151 or 4.84
-    main_tables_blob = "\n".join(cell.text.strip() for tbl in doc.tables[1:7] for row in tbl.rows[1:] for cell in row.cells[1:])
+    # Also verify statistical tables Bảng 1..6 in DOCX contain ZERO English decimal dots like 1.151 or 4.84
+    stat_tbls = [
+        tbl
+        for tbl in doc.tables
+        if len(tbl.rows[0].cells) >= 5
+        and tbl.rows[0].cells[0].text.strip() in {"Tham số", "Mô hình", "Cặp đối chứng", "Chế độ / Phân tầng mùa", "Đặc trưng / Cụm vật lý"}
+    ]
+    assert len(stat_tbls) == 6, f"Expected 6 main statistical tables, found {len(stat_tbls)}"
+    main_tables_blob = "\n".join(cell.text.strip() for tbl in stat_tbls for row in tbl.rows[1:] for cell in row.cells[1:])
     english_dec = re.findall(r"\b\d+\.\d{2,3}\b", main_tables_blob)
     assert not english_dec, f"Found unformatted English decimal dots in main DOCX tables: {english_dec[:8]}"
 
