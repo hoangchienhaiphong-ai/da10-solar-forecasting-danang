@@ -332,7 +332,7 @@ def test_3_number_and_citation_traceability() -> str:
     ]
     assert len(stat_tbls) == 6, f"Expected 6 main statistical tables, found {len(stat_tbls)}"
     main_tables_blob = "\n".join(cell.text.strip() for tbl in stat_tbls for row in tbl.rows[1:] for cell in row.cells[1:])
-    english_dec = re.findall(r"\b\d+\.\d{2,3}\b", main_tables_blob)
+    english_dec = re.findall(r"\b\d+\.\d{2,3}\b(?!,\d)", main_tables_blob)
     assert not english_dec, f"Found unformatted English decimal dots in main DOCX tables: {english_dec[:8]}"
 
     checked_numbers = 0
