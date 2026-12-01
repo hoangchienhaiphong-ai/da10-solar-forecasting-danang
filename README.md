@@ -14,7 +14,7 @@
 - **Video demo 3 phút:** `[ĐẶT FILE demo/DA10_Demo_3phut.mp4 HOẶC ĐIỀN LINK YOUTUBE/DRIVE KHÔNG CÔNG KHAI TRƯỚC KHI NỘP]` *(kịch bản quay chi tiết tại `demo/VIDEO_DEMO_SCRIPT_3MIN.md`)*
 - **Git Release Tag của gói `.zip`:** `v1.1.0`
 - **Commit khóa bản đăng ký trước (`PreRegistration_DA10.md`) trước khi chạy tập Test:** `bc6d524efdb73b1fcf4ee52b2fff937b483cdd14` (`2026-11-30 10:42:18 +0700`)
-- **Commit đóng băng mã nguồn & kết quả:** `8fcb0d61bd258cae6b946231813c627684fce64b`
+- **Commit đóng băng mã nguồn & kết quả:** `57ddfaea6f1152b178a48d3ecfe1e8273f9729d1`
 
 ---
 
