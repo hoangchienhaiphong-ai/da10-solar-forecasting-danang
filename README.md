@@ -14,7 +14,7 @@
 - **Video demo 3 phút:** `https://youtu.be/-dik_-j-I8Q`
 - **Git Release Tag của gói `.zip`:** `v1.1.0`
 - **Commit khóa bản đăng ký trước (`PreRegistration_DA10.md`) trước khi chạy tập Test:** `bc6d524efdb73b1fcf4ee52b2fff937b483cdd14` (`2026-11-30 10:42:18 +0700`)
-- **Commit đóng băng mã nguồn & kết quả:** `004f97991fa992e75bcba71d7c825c09aaffc632`
+- **Commit đóng băng mã nguồn & kết quả:** `97cb9d9565d32d52c8a2c5e2f1873258a17b14c1`
 
 ---
 
