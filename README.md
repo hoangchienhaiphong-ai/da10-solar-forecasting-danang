@@ -10,7 +10,7 @@
 
 ## 1. Thông tin Kho Mã nguồn, Dấu thời gian Git & Video Demo
 
-- **Kho mã GitHub công khai:** `[CHỜ CẬP NHẬT LINK SAU KHI PUSH — chạy tools/set_github_url.py --github https://github.com/<tai-khoan>/da10-solar-danang]` *(lịch sử `.git/` đầy đủ đã được đính kèm trực tiếp trong gói `.zip` này để kiểm tra offline)*
+- **Kho mã GitHub công khai:** `https://github.com/hoangchienhaiphong-ai/da10-solar-forecasting-danang`
 - **Video demo 3 phút:** `[ĐẶT FILE demo/DA10_Demo_3phut.mp4 HOẶC ĐIỀN LINK YOUTUBE/DRIVE KHÔNG CÔNG KHAI TRƯỚC KHI NỘP]` *(kịch bản quay chi tiết tại `demo/VIDEO_DEMO_SCRIPT_3MIN.md`)*
 - **Git Release Tag của gói `.zip`:** `v1.1.0`
 - **Commit khóa bản đăng ký trước (`PreRegistration_DA10.md`) trước khi chạy tập Test:** `bc6d524efdb73b1fcf4ee52b2fff937b483cdd14` (`2026-11-30 10:42:18 +0700`)
