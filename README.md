@@ -101,7 +101,7 @@ py -3.11 -m venv .venv_da10
 
 ### 4.2. Mở và Chạy trên Google Colab
 1. Tải tệp `notebooks/DA10_Solar_Forecasting_DaNang.ipynb` lên **Google Colab**.
-2. Chọn **`Runtime -> Run all`**. Ô mã đầu tiên cài đặt đúng phiên bản `xgboost==2.1.2`, `shap==0.46.0`, `statsmodels==0.14.4` và tự động tải dữ liệu thô từ NASA POWER API v2.10.5 nếu chưa có tệp cục bộ.
+2. Chọn **`Runtime -> Run all`**. Ô mã đầu tiên cài đặt phiên bản tương thích (`xgboost==2.1.2`, `shap>=0.47.0` cho môi trường Python 3.13 / NumPy 2.x của Colab, `statsmodels>=0.14.4`) và tự động tải dữ liệu thô từ NASA POWER API v2.10.5 nếu chưa có tệp cục bộ *(nếu Colab vừa nâng cấp gói nhị phân C, bấm `Runtime -> Restart session and run all` một lần)*.
 
 ### 4.3. Đẩy Kho Mã lên GitHub Cá nhân (dành cho sinh viên trước khi nộp)
 ```powershell

@@ -609,7 +609,7 @@ def build_docx(
         [
             "Gemini 4 Carbon (High)\n(Antigravity IDE)",
             "Hỗ trợ viết mã Python 3.11 tải dữ liệu, kiểm thử pytest, chạy 5 hạt giống, TreeSHAP và biên tập cấu trúc – câu chữ báo cáo.",
-            "Tự chạy lại toàn bộ mã nguồn, đối chiếu từng con số với tệp CSV xuất ra, kiểm tra trực quan 8 biểu đồ và nắm vững thuật toán để vấn đáp.",
+            "Tự chạy lại mã nguồn trên máy và Google Colab (bác bỏ gợi ý sửa tạm np.floating bị lỗi kiểu bất biến, nâng shap >= 0.47.0), kiểm chứng 23 nguồn trên Zotero và đối chiếu từng con số CSV.",
         ],
     ]
     add_doc_table(
@@ -626,7 +626,7 @@ def build_docx(
     p_sig.paragraph_format.first_line_indent = Cm(0)
     p_sig.paragraph_format.space_before = Pt(8)
     p_sig.paragraph_format.line_spacing = 1.35
-    r_sig = p_sig.add_run("Đà Nẵng, ngày 01 tháng 12 năm 2026\nSinh viên thực hiện\nNguyễn Hữu Lộc (MSSV: 3120225083)")
+    r_sig = p_sig.add_run("Đà Nẵng, ngày 06 tháng 12 năm 2026\nSinh viên thực hiện\nNguyễn Hữu Lộc (MSSV: 3120225083)")
     r_sig.font.name = "Times New Roman"
     r_sig.font.size = Pt(12.5)
     r_sig.italic = True
@@ -1013,7 +1013,7 @@ def build_docx(
 
     add_h2("5.1. Ý nghĩa vật lý của khoảng cách hiệu năng và kết quả âm tính một phần ở H1b")
     add_p(
-        f"Hai mô hình cây nâng kỹ năng dự báo thêm +14,03% đến +15,43% so với Smart Persistence. Lý do bắt nguồn từ nhịp biến đổi thời tiết rất nhanh ở duyên hải miền Trung. Giả định giữ nguyên chỉ số quang đãng *K*_{{t}} sau 24 giờ thường sai lớn khi gió mùa tràn về hoặc ngay sau một cơn dông nhiệt đới, trong khi biên độ nhiệt ngày, mưa tích lũy 3 ngày và biến thiên độ phủ mây giúp mô hình điều chỉnh dự báo sát mức trung bình có điều kiện hơn ({paren_cite(arts['yang2020verification'])}; {paren_cite(arts['safari2026solar1'])}).",
+        f"Hai mô hình cây nâng kỹ năng dự báo thêm +14,03% đến +15,43% so với Smart Persistence. Lý do nằm ở nhịp đổi thay thời tiết rất nhanh ven biển miền Trung. Giả định giữ nguyên chỉ số quang đãng *K*_{{t}} sau 24 giờ thường sai lớn mỗi đợt gió mùa tràn về hoặc ngay sau cơn dông nhiệt đới. Nhờ kết hợp biên độ nhiệt ngày, lượng mưa tích lũy 3 ngày và xu thế độ phủ mây, mô hình điều chỉnh dự báo sát mức kỳ vọng có điều kiện hơn ({paren_cite(arts['yang2020verification'])}; {paren_cite(arts['safari2026solar1'])}).",
     )
     add_p(
         "Kết quả âm tính một phần ở H1b gợi ra một nhận xét thực chất về thiết kế đặc trưng. XGBoost thắng Ridge có ý nghĩa thống kê (*p* một phía hiệu chỉnh Holm bằng 0,0197), nhưng mức giảm RMSE chỉ đạt 2,31% thay vì 5,0%. Đó là vì các biến phi tuyến có cơ sở vật lý (như *K*_{t}, tỷ số trời quang, logarit mưa và hàm điều hòa chu kỳ năm) đã tuyến tính hóa phần lớn bài toán, giúp Ridge thu được tới 87% lợi thế kỹ năng của XGBoost (+13,43% trên +15,43%). Phần chênh 2,31% còn lại của XGBoost chủ yếu nằm ở khúc gãy phi tuyến khi độ phủ mây vượt 85% (Hình C2b). Mức sàn sai số quanh 1,15 kWh/m^{2}/ngày phản ánh phần ngẫu nhiên của mây ngày *t* + 1 mà dữ liệu quá khứ tại một điểm không thể đoán hết nếu thiếu dự báo số trị (NWP).",
@@ -1056,15 +1056,15 @@ def build_docx(
     for c_pre, c_txt in [
         (
             "• Chương 1 (Bản chất, chức năng và tính lặp lại của KHTN): ",
-            "Lúc mới bắt đầu, tôi chỉ quen chạy đua hạ thấp sai số RMSE. Bốn chức năng ở Chương 1 đã giúp tôi định vị lại trọng tâm vào dự báo có khoảng bất định đi kèm mô tả khí hậu 11 năm và giải thích cơ chế vật lý. Tôi cũng chuyển sang môi trường ảo Python 3.11.9 ghim chặt phiên bản thư viện và khóa 5 hạt giống để chạy lại khớp trên Google Colab.",
+            "Lúc mới nhận đề, tôi chỉ nghĩ tới chuyện hạ thấp sai số RMSE. Bốn chức năng ở Chương 1 giúp tôi chuyển trọng tâm sang dự báo có khoảng bất định đi kèm mô tả khí hậu 11 năm và giải thích cơ chế vật lý. Trên máy cá nhân, tôi lập môi trường ảo Python 3.11.9 và khóa 5 hạt giống cố định. Khi đưa sổ tay lên Google Colab chạy kiểm tra, nền tảng đám mây nâng lên Python 3.13 và NumPy 2.x làm gãy bản ghim shap 0.46.0, giúp tôi thấm thía tính lặp lại phụ thuộc chặt vào hạ tầng phần mềm.",
         ),
         (
             "• Chương 2 (Phát hiện vấn đề, giả thuyết và khoảng trống có giới hạn): ",
-            "Khi đọc 20 bài báo trên CrossRef và OpenAlex, tôi lúng túng vì mỗi bài dùng một thang thời gian khác nhau nên mức cải thiện RMSE phân tán rất rộng. Thay vì viết câu chủ quan rằng 'chưa ai làm', tôi giới hạn rõ phạm vi tuyên bố theo đúng cơ sở dữ liệu, từ khóa và ngày tra cứu. Tôi cũng khóa trước ngưỡng bảo thủ *X* = 5,0% cho H1b.",
+            "Lúc mới đọc tài liệu, tôi khá lúng túng trước các mức sai số. Khi nạp tệp thư viện .bib gồm 23 nguồn vào phần mềm Zotero (xác nhận 0 bài bị rút) và bấm mở đọc tóm tắt từng bài báo gốc trên trình duyệt, tôi mới thấy mỗi tác giả dùng một thang thời gian rất khác nhau. Thay vì viết câu chủ quan rằng 'chưa ai làm', tôi giới hạn phạm vi tuyên bố theo đúng cơ sở dữ liệu, từ khóa và ngày tra cứu. Tôi cũng khóa trước ngưỡng bảo thủ *X* = 5,0% cho H1b.",
         ),
         (
             "• Chương 3 (Thiết kế đối chứng và kiểm soát rò rỉ dữ liệu): ",
-            "Bẫy kỹ thuật dễ vấp nhất nằm ở ngày 31/12/2023. Nếu cắt theo ngày quan trắc hoặc chia k-fold ngẫu nhiên, nhãn mục tiêu ngày 01/01/2024 và biến bức xạ trễ giữa các lát cắt sẽ làm lộ thông tin tương lai. Nhờ Chương 3, tôi chuyển sang định danh theo *τ* = *t* + 1, đặt gap = 1 cho TimeSeriesSplit, lập 4 mốc tham chiếu và viết 5 kiểm thử pytest.",
+            "Bẫy kỹ thuật dễ vấp nhất nằm ở ngày 31/12/2023. Nếu tách tập theo ngày quan trắc hoặc chia k-fold ngẫu nhiên, nhãn mục tiêu ngày 01/01/2024 cùng biến bức xạ trễ giữa các lát cắt sẽ làm lộ thông tin tương lai. Nhờ nguyên tắc đối chứng ở Chương 3, tôi chuyển sang định danh theo *τ* = *t* + 1, đặt gap = 1 cho TimeSeriesSplit và dựng đủ 4 mốc tham chiếu. Năm bài kiểm thử pytest giúp khóa chặt ranh giới này.",
         ),
         (
             "• Chương 4 (Dữ liệu FAIR, độ không đảm bảo đo và kiểm định thống kê): ",
@@ -1072,11 +1072,11 @@ def build_docx(
         ),
         (
             "• Chương 5 (Cấu trúc IMRAD, mạch lập luận và chuẩn trình bày): ",
-            "Bản nháp đầu tiên bộc lộ khá nhiều lỗi hình thức. Trong tệp xuất ra có phông phụ rò từ theme Word, dấu chấm thập phân tiếng Anh, bảng đứt dòng lẻ và nhiều câu ghép dài bảy mươi chữ rất nặng nề. Áp dụng Chương 5, tôi tách câu ngắn – dài tự nhiên, dùng chỉ số trên/dưới toán học, tạo trường Danh mục bảng – hình tự động và rà khớp 23 tài liệu APA 7.",
+            "Bản nháp đầu tiên bộc lộ khá nhiều lỗi hình thức. Tệp xuất ra bị lẫn phông phụ từ theme Word, sót dấu chấm thập phân tiếng Anh, đứt bảng lẻ dòng và có câu ghép dài bảy mươi chữ rất nặng nề. Áp dụng Chương 5, tôi viết lại câu ngắn – dài tự nhiên, dùng chỉ số trên/dưới toán học và tạo trường Danh mục bảng – hình tự động. Cả 23 tài liệu APA 7 đều được rà khớp hai chiều.",
         ),
         (
             "• Chương 6 (Liêm chính khoa học, trách nhiệm với AI và liên ngành): ",
-            "Thử thách lớn nhất xuất hiện ngay lúc chấm tập Test. XGBoost chỉ giảm 2,31% RMSE trước Ridge (hụt mức 5,0% của H1b) và biến độ ẩm lại mang dấu SHAP dương nhỏ, nhưng tôi quyết định giữ nguyên bản đăng ký trước để mổ xẻ vai trò tuyến tính hóa của biến vật lý cùng đa cộng tuyến mây – mưa – ẩm. Việc tự bắt lỗi lọc nhãn '5%' trùng '95%' cũng nhắc tôi kiểm chứng mọi dòng mã.",
+            "Thử thách lớn nhất xuất hiện ngay lúc chấm tập Test. XGBoost chỉ giảm 2,31% RMSE trước Ridge (hụt mức 5,0% của H1b) và biến độ ẩm mang dấu SHAP dương nhỏ, nhưng tôi giữ nguyên bản đăng ký trước để phân tích vai trò tuyến tính hóa của biến vật lý cùng đa cộng tuyến. Khi gỡ lỗi shap 0.46.0 trên Google Colab (NumPy 2.x), công cụ AI từng gợi ý gán đè thuộc tính np.floating bị lỗi kiểu bất biến, buộc tôi tự đọc ngoại lệ, nâng shap >= 0.47.0 và khởi động lại kernel. Việc đó cùng lần bắt lỗi lọc nhãn '5%' trùng '95%' nhắc tôi kiểm chứng mọi dòng mã.",
         ),
     ]:
         add_p(c_txt, bold_prefix=c_pre, indent=False, left_indent_cm=0.3)
@@ -1199,7 +1199,7 @@ def build_docx(
         ["3", "Khóa Master Plan v2.0", "Gemini 4 Carbon (Medium)", "Hợp nhất quy trình thực thi & môi trường", "Xác nhận dùng Python 3.11.9 tương thích Google Colab."],
         ["4", "Tra cứu DOI & tải dữ liệu", "Gemini 4 Carbon (High)", "Viết script CrossRef/OpenAlex & tải 11 biến", "Kiểm tra HTTP 200 cho 20 DOI, đọc header JSON & commit bc6d524."],
         ["5", "Thực nghiệm 5 seeds & SHAP", "Gemini 4 Carbon (High)", "Cài đặt 30 biến, pytest, DM-HLN, Conformal", "Chạy pytest 5/5 passed, rà soát CSV & sửa lỗi lọc nhãn fig08."],
-        ["6", "Thẩm định hậu kỳ & hoàn thiện", "Claude Opus 5.5 & Gemini 4", "Làm lại bố cục đa phân vùng, chuẩn hóa câu chữ", "Kiểm tra số liệu Rutan (2015), nhịp câu tự nhiên, trường SEQ/TOC & kiểm định 6/6."],
+        ["6", "Thẩm định hậu kỳ & hoàn thiện", "Claude Opus 5.5 & Gemini 4", "Làm lại bố cục đa phân vùng, chuẩn hóa câu chữ & vá Colab", "Bác bỏ gợi ý sửa np.floating lỗi trên Colab (nâng shap>=0.47), nạp Zotero & kiểm định 6/6."],
     ]
     add_doc_table(
         "Nhật ký các giai đoạn sử dụng công cụ AI và quy trình kiểm chứng của sinh viên",

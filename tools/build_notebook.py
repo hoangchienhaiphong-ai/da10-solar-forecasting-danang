@@ -61,7 +61,8 @@ warnings.filterwarnings("ignore", category=UserWarning)
 
 IN_COLAB = "google.colab" in sys.modules
 if IN_COLAB:
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "xgboost==2.1.2", "shap==0.46.0", "statsmodels==0.14.4", "psutil"])
+    # Google Colab nâng lên Python 3.13 / NumPy 2.x nên cần shap>=0.47.0 (khởi động lại Runtime nếu vừa nâng gói C-extension)
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "xgboost==2.1.2", "shap>=0.47.0", "statsmodels>=0.14.4", "psutil"])
 
 # Xác định thư mục gốc của kho mã nguồn DA10
 cwd = Path.cwd().resolve()
@@ -139,11 +140,17 @@ print(f"Tập Test độc lập (2024–2025): {len(test_df)} mẫu  | target_da
 print(f"Ô lưới Huế Zero-shot        : {len(hue_sup)} mẫu  | target_date: {hue_sup['target_date'].min().date()} -> {hue_sup['target_date'].max().date()}")
 
 # Thực thi trực tiếp bộ unit test chống rò rỉ dữ liệu
+import os as _os
+_pytest_env = _os.environ.copy()
+_pytest_env["PYTHONIOENCODING"] = "utf-8"
 pytest_res = subprocess.run(
     [sys.executable, "-m", "pytest", str(PROJECT_ROOT / "tests" / "test_no_leakage.py"), "-v"],
     cwd=str(PROJECT_ROOT),
+    env=_pytest_env,
     capture_output=True,
     text=True,
+    encoding="utf-8",
+    errors="replace",
 )
 print(pytest_res.stdout)
 assert pytest_res.returncode == 0, "Kiểm thử chống rò rỉ thất bại!" """
