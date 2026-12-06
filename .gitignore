@@ -19,3 +19,4 @@ Thumbs.db
 
 # Local authoring & helper utilities (excluded from clean submission package)
 tools/
+.vscode/

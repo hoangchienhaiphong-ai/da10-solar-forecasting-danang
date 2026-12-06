@@ -150,3 +150,8 @@ def test_transformers_and_climatology_ignore_test_data(danang_supervised: pd.Dat
     # Baselines produce finite non-negative predictions
     assert np.all(np.isfinite(RawPersistenceRegressor().fit(X_train, y_train).predict(X_test)))
     assert np.all(SmartPersistenceRegressor().fit(X_train, y_train).predict(X_test) >= 0.0)
+
+
+if __name__ == "__main__":
+    raise SystemExit(pytest.main([str(Path(__file__).resolve()), "-v"]))
+
